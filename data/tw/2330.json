@@ -3501,13 +3501,13 @@
   "pbr": 8.56,
   "adr": {
     "symbol": "TSM",
-    "close": 371.42,
-    "close_date": "2026-12-02",
-    "change": -6.9,
-    "change_pct": -1.82,
+    "close": 376.05,
+    "close_date": "2026-12-03",
+    "change": 5.44,
+    "change_pct": 1.47,
     "ratio": 5,
-    "fx_rate": 32.966,
-    "implied_tw_price": 2448.85,
-    "premium_pct": 7.41
+    "fx_rate": 32.909,
+    "implied_tw_price": 2475.09,
+    "premium_pct": 7.15
   }
 }

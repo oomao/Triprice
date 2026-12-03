@@ -3501,13 +3501,13 @@
   "pbr": 2.47,
   "adr": {
     "symbol": "UMC",
-    "close": 13.92,
-    "close_date": "2026-12-02",
-    "change": -0.7,
-    "change_pct": -4.79,
+    "close": 14.47,
+    "close_date": "2026-12-03",
+    "change": 0.51,
+    "change_pct": 3.65,
     "ratio": 5,
-    "fx_rate": 32.966,
-    "implied_tw_price": 91.78,
-    "premium_pct": -3.19
+    "fx_rate": 32.909,
+    "implied_tw_price": 95.24,
+    "premium_pct": 2.52
   }
 }
