@@ -3531,21 +3531,21 @@
     },
     {
       "date": "2026-12-04",
-      "updated": "2026-12-04 05:20:34+08:00",
-      "avg_premium_pct": 4.07,
+      "updated": "2026-12-04 18:55:55+08:00",
+      "avg_premium_pct": 4.43,
       "avg_adr_change_pct": 2.58,
       "signal_code": "bull",
       "per_adr": {
         "TSM": {
-          "premium_pct": 7.15,
+          "premium_pct": 7.52,
           "adr_change_pct": 1.47
         },
         "HNHPF": {
-          "premium_pct": 0.93,
+          "premium_pct": 1.28,
           "adr_change_pct": 1.18
         },
         "ASX": {
-          "premium_pct": 4.12,
+          "premium_pct": 4.49,
           "adr_change_pct": 5.09
         }
       },

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04 05:20:34+08:00",
-  "avg_premium_pct": 4.07,
+  "updated": "2026-12-04 18:55:55+08:00",
+  "avg_premium_pct": 4.43,
   "avg_adr_change_pct": 2.58,
   "signal_label": "偏多",
   "signal_code": "bull",
-  "fx_rate": 32.909,
-  "fx_date": "2026-12-03",
+  "fx_rate": 33.024,
+  "fx_date": "2026-12-04",
   "adrs": [
     {
       "adr": "TSM",
@@ -19,8 +19,8 @@
       "adr_close_date": "2026-12-03",
       "adr_change": 5.44,
       "adr_change_pct": 1.47,
-      "implied_tw_price": 2475.09,
-      "premium_pct": 7.15,
+      "implied_tw_price": 2483.74,
+      "premium_pct": 7.52,
       "ratio": 5
     },
     {
@@ -35,8 +35,8 @@
       "adr_close_date": "2026-12-03",
       "adr_change": 0.16,
       "adr_change_pct": 1.18,
-      "implied_tw_price": 226.08,
-      "premium_pct": 0.93,
+      "implied_tw_price": 226.87,
+      "premium_pct": 1.28,
       "ratio": 2
     },
     {
@@ -51,8 +51,8 @@
       "adr_close_date": "2026-12-03",
       "adr_change": 1.73,
       "adr_change_pct": 5.09,
-      "implied_tw_price": 587.26,
-      "premium_pct": 4.12,
+      "implied_tw_price": 589.31,
+      "premium_pct": 4.49,
       "ratio": 2
     }
   ],
