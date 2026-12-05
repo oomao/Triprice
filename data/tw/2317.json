@@ -3503,13 +3503,13 @@
   "pbr": 1.59,
   "adr": {
     "symbol": "HNHPF",
-    "close": 13.74,
-    "close_date": "2026-12-03",
-    "change": 0.16,
-    "change_pct": 1.18,
+    "close": 13.23,
+    "close_date": "2026-12-04",
+    "change": -0.51,
+    "change_pct": -3.71,
     "ratio": 2,
-    "fx_rate": 33.024,
-    "implied_tw_price": 226.87,
-    "premium_pct": 1.28
+    "fx_rate": 32.918,
+    "implied_tw_price": 217.75,
+    "premium_pct": -2.35
   }
 }
