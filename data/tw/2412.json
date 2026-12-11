@@ -3501,13 +3501,13 @@
   "pbr": 3.47,
   "adr": {
     "symbol": "CHT",
-    "close": 51.01,
-    "close_date": "2026-12-09",
-    "change": 0.43,
-    "change_pct": 0.85,
+    "close": 51.49,
+    "close_date": "2026-12-10",
+    "change": 0.48,
+    "change_pct": 0.94,
     "ratio": 10,
-    "fx_rate": 33.045,
-    "implied_tw_price": 168.56,
-    "premium_pct": 0.94
+    "fx_rate": 33.043,
+    "implied_tw_price": 170.14,
+    "premium_pct": 0.67
   }
 }
