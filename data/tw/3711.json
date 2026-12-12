@@ -3508,13 +3508,13 @@
   "pbr": 5.12,
   "adr": {
     "symbol": "ASX",
-    "close": 31.22,
-    "close_date": "2026-12-10",
-    "change": -1.76,
-    "change_pct": -5.34,
+    "close": 31.2,
+    "close_date": "2026-12-11",
+    "change": -0.02,
+    "change_pct": -0.06,
     "ratio": 2,
-    "fx_rate": 33.043,
-    "implied_tw_price": 515.8,
-    "premium_pct": -3.77
+    "fx_rate": 33.0366,
+    "implied_tw_price": 515.37,
+    "premium_pct": 5.18
   }
 }
