@@ -1,8 +1,22 @@
 <script setup>
-import { ref, reactive, computed, onMounted } from 'vue'
-import { RouterLink } from 'vue-router'
+import { ref, reactive, computed, watch } from 'vue'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { CONDITIONS, evaluate } from '../lib/screener.js'
 import { fetchData } from '../lib/data.js'
+import PremarketPanel from '../components/PremarketPanel.vue'
+
+// Two screeners on one page: 盤前技術訊號 (whole market, default) and the
+// original valuation screener over the 26 preloaded stocks. ?tab= keeps it linkable.
+const route = useRoute()
+const router = useRouter()
+const TABS = [
+  { key: 'premarket', label: '盤前技術訊號' },
+  { key: 'valuation', label: '估值條件' },
+]
+const tab = computed(() => (route.query.tab === 'valuation' ? 'valuation' : 'premarket'))
+function setTab(key) {
+  router.replace({ query: { ...route.query, tab: key === 'premarket' ? undefined : key } })
+}
 
 const stocksMeta = ref(null)
 const stocks = ref([])     // array of full TW JSONs
@@ -50,7 +64,11 @@ function persist() {
   } catch { /* ignore */ }
 }
 
-onMounted(async () => {
+// The valuation tab pulls 26 stock files — only do that once it's actually opened.
+let started = false
+watch(tab, (t) => { if (t === 'valuation' && !started) { started = true; loadValuation() } }, { immediate: true })
+
+async function loadValuation() {
   try {
     stocksMeta.value = await fetchData('stocks.json')
     const codes = Object.keys(stocksMeta.value.tw_stocks)
@@ -65,7 +83,7 @@ onMounted(async () => {
   } finally {
     loading.value = false
   }
-})
+}
 
 const activeKeys = computed(() => Object.keys(active).filter(k => active[k]))
 const marketCtx = computed(() => ({ vix: fx.value?.vix ?? null }))
@@ -114,7 +132,31 @@ function hitMark(v) {
 
 <template>
   <div>
-    <h1 class="text-2xl font-bold tracking-tight mb-1">多條件選股器</h1>
+    <div class="mb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">選股</h1>
+        <p class="text-sm text-slate-500 mt-0.5">
+          <template v-if="tab === 'premarket'">每個交易日開盤前，全市場日 KD / RSI / 乖離訊號一次看完，依成交量排序</template>
+          <template v-else>預載 26 檔的估值條件組合</template>
+        </p>
+      </div>
+      <div class="inline-flex self-start sm:self-auto border border-[#0a0e16] text-xs shrink-0" role="tablist">
+        <button
+          v-for="t in TABS"
+          :key="t.key"
+          type="button"
+          role="tab"
+          :aria-selected="tab === t.key"
+          class="px-3 py-1.5 transition"
+          :class="tab === t.key ? 'bg-[#0a0e16] text-white' : 'bg-white text-slate-600 hover:text-[#0a0e16]'"
+          @click="setTab(t.key)"
+        >{{ t.label }}</button>
+      </div>
+    </div>
+
+    <PremarketPanel v-if="tab === 'premarket'" />
+
+    <template v-else>
     <p class="text-sm text-slate-500 mb-5 leading-relaxed">
       勾選條件 + 設參數，把符合的股票排出來。VIX 為大盤層級條件（一檔只會 hit 0/1 次）。
       <strong>所有運算都在你的瀏覽器執行</strong>，沒上傳。
@@ -295,5 +337,6 @@ function hitMark(v) {
         </div>
       </details>
     </div>
+    </template>
   </div>
 </template>

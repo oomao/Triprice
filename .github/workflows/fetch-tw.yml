@@ -43,5 +43,7 @@ jobs:
             echo "No changes"
           else
             git commit -m "data: update TW + ETF + market $(date -u +%Y-%m-%d)"
+            # premarket.yml also pushes data to main; rebase onto it first.
+            git pull --rebase origin main
             git push
           fi

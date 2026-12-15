@@ -21,6 +21,8 @@ const TPE_OFFSET = 8 * HOUR
 // routinely starts hours late: TW commits land ~18:30–22:00 for a 14:00 schedule).
 export const TW_SCHEDULE = { days: [1, 2, 3, 4, 5], hour: 14, warnLate: 9, staleLate: 30 }
 export const ADR_SCHEDULE = { days: [2, 3, 4, 5, 6], hour: 6, warnLate: 6, staleLate: 26 }
+// premarket.yml runs 15:30 / 19:00 on trading days plus a 06:30 fallback before the open.
+export const PREMARKET_SCHEDULE = { days: [1, 2, 3, 4, 5], hour: 15, warnLate: 9, staleLate: 30 }
 
 export function parseTpe(iso) {
   if (!iso) return null

@@ -60,6 +60,7 @@ body {
 .dark .bg-white { background-color: var(--surface); }
 .dark .bg-slate-50 { background-color: var(--surface-2); }
 .dark .bg-slate-100 { background-color: var(--surface-2); }
+.dark .hover\:bg-slate-50:hover { background-color: var(--surface-2); }
 .dark .bg-\[\#f1efe9\] { background-color: var(--surface-2); }
 .dark .bg-\[\#f7f5f0\] { background-color: var(--surface-2); }
 .dark .border-\[\#e7e7e1\] { border-color: var(--rule); }

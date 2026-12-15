@@ -1,0 +1,71 @@
+name: Pre-market screener
+
+# Whole-market daily KD / RSI / bias signals for the /screener 盤前 tab.
+# Each run costs ~3 requests (TWSE + TPEx quotes for the new day, TWSE share
+# counts) and is idempotent: no new trading day → nothing committed.
+on:
+  schedule:
+    # Taipei = UTC+8. GitHub cron often starts hours late, so there are three
+    # chances to have the list ready before the next 09:00 open.
+    - cron: '30 7 * * 1-5'    # 15:30 TPE, after TWSE / TPEx publish the close
+    - cron: '0 11 * * 1-5'    # 19:00 TPE, retry if TPEx was late
+    - cron: '30 22 * * 0-4'   # 06:30 TPE Mon–Fri, last chance before the open
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Fill missing trading days within the last N calendar days (blank = normal run)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  actions: write   # to dispatch deploy.yml (GITHUB_TOKEN pushes don't trigger it)
+
+concurrency:
+  group: premarket
+  cancel-in-progress: false
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31'
+      - name: Fetch quotes + compute signals
+        env:
+          BACKFILL: ${{ inputs.backfill }}
+        run: |
+          if [[ "$BACKFILL" =~ ^[0-9]+$ ]]; then
+            python scripts/fetch_premarket.py --backfill "$BACKFILL"
+          else
+            python scripts/fetch_premarket.py
+          fi
+      - name: Commit & push
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/premarket.json history/
+          if git diff --staged --quiet; then
+            echo "No changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "data: update premarket signals $(TZ=Asia/Taipei date +%Y-%m-%d)"
+            # Other data workflows push to main too — rebase onto whatever landed meanwhile.
+            pushed=false
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push; then pushed=true; break; fi
+              sleep 10
+            done
+            $pushed || { echo "push failed after 3 attempts"; exit 1; }
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Deploy
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

@@ -37,6 +37,7 @@
 | **個股頁預測整合** | **2330 / 2317 / 3711 個股頁顯示一張「明日開盤預測」strip（同 Ridge 模型）— 把短期訊號跟長期估值放在同一頁。** |
 | **夜盤訊號速覽** | **`/adr` 頁：3 檔重點 ADR 平均溢價 + 費城半導體指數（^SOX）的 5 段標籤（強烈偏多 → 強烈偏空 / 強勢 → 弱勢）+ 30 日 sparkline（含 min/max 標記）。** |
 | **ETF 全覽 + 評分** | **`/etf` 頁：列出全部主流台股 ETF（過濾掉債券/槓桿）。4 維相對評分（殖利率、1Y 報酬、規模、穩定度）。可依分類過濾、欄位排序** |
+| **盤前技術訊號** | **`/screener` 預設分頁：全市場（上市 + 上櫃普通股，約 1,900 檔）每個交易日收盤後掃描五個日線訊號 — 權值百大 KD 金叉、低檔 KD 金叉（K<30）、20 日乖離 ≥ +10%、RSI(15) ≤ 40、RSI(15) ≤ 30 — 合併成一張表、依成交量排序；點條件卡片篩選，可切「符合任一 / 全部符合」。原本的估值條件選股器移到「估值條件」分頁** |
 | **大盤儀表板** | **`/market` 頁：加權指數 + 櫃買指數現況（含 1Y 走勢）+ 三大法人近 30 日買賣超。** |
 | **K 線 + 均線** | **個股頁：日 K 線（紅漲綠跌）+ MA5/MA20/MA60 + 成交量副圖。可切換 1M / 3M / 6M / 1Y 區間** |
 | **三大法人籌碼** | **個股頁：近 30 日外資 / 投信 / 自營商買賣超堆疊柱狀圖 + 5 日累計卡片** |
@@ -186,6 +187,11 @@ python scripts/fetch_etf.py --limit 40 # 只抓前 40 檔（本地測試用）
 
 # 抓大盤（TAIEX + OTC + 三大法人）
 python scripts/fetch_market.py
+
+# 盤前技術訊號（全市場；證交所 + 櫃買每日收盤行情，不需 FinMind）
+python scripts/fetch_premarket.py --backfill 370  # 第一次：回補約一年日 K 到 history/daily/
+python scripts/fetch_premarket.py                 # 之後：補最近缺的交易日 + 重算 data/premarket.json
+python scripts/fetch_premarket.py --no-fetch      # 只用已存的歷史重算
 ```
 
 抓完的 JSON 會寫到 `data/tw/{code}.json`、`data/fx.json`、`data/adr_signal.json`、`data/adr_prediction.json`、`data/last_updated.json`。
@@ -226,6 +232,7 @@ python scripts/fetch_market.py
 │   │   ├── BandChart.vue        # 估值帶狀圖（純 SVG，無依賴）
 │   │   ├── ValuationScale.vue   # 便宜→合理→昂貴刻度 + 現價標記
 │   │   ├── StockSearch.vue      # 頂部全市場搜尋
+│   │   ├── PremarketPanel.vue   # 選股頁「盤前技術訊號」分頁
 │   │   ├── CandleChart.vue      # 日 K + MA + 成交量
 │   │   └── ChipsChart.vue       # 三大法人堆疊柱狀
 │   └── views/
@@ -233,6 +240,7 @@ python scripts/fetch_market.py
 │       ├── StockDetailView.vue  # 個股估值頁（判讀卡 + BandChart）
 │       ├── ETFListView.vue      # ETF 全覽 + 評分
 │       ├── MarketView.vue       # 大盤（TAIEX/OTC + 三大法人）
+│       ├── ScreenerView.vue     # 選股（盤前技術訊號 / 估值條件 兩個分頁）
 │       ├── ADRDashboardView.vue # ADR 訊號儀表板
 │       └── AboutView.vue        # 估值方法說明
 ├── public/
@@ -247,18 +255,24 @@ python scripts/fetch_market.py
 │   ├── etf_list.json            # 全 ETF 清單 + 4 維相對評分
 │   ├── market.json              # TAIEX/OTC + 三大法人 30 日買賣超
 │   ├── names.json               # 全上市櫃代號 → 名稱（搜尋用，fetch_etf.py 每日更新）
+│   ├── premarket.json           # 盤前技術訊號：命中任一條件的股票 + KD / RSI / 乖離
 │   └── tw/{code}.json           # 每檔股票估值資料 + price_history + kline + chips
+├── history/                     # 盤前訊號用的全市場日 K（不部署到 Pages）
+│   ├── daily/{YYYY-MM-DD}.json  # 每交易日一檔：代號 → [開, 高, 低, 收, 張, 成交值百萬, 漲跌]，保留 300 個交易日
+│   └── meta.json                # 名稱 / 上市櫃別 / 發行股數（算市值排名）+ 已知休市日
 ├── scripts/
 │   ├── fetch_tw.py              # 抓台股 + 計算估值
 │   ├── fetch_us.py              # 抓 ADR + 匯率 + SOX
 │   ├── fetch_etf.py             # 抓 ETF 全覽 + 4 維評分
 │   ├── fetch_market.py          # 抓 TAIEX/OTC + 三大法人
 │   ├── predict_open_high_low.py # Ridge + Conformal 隔日預測 + walk-forward
+│   ├── fetch_premarket.py       # 全市場日 K + 盤前技術訊號
 │   └── requirements.txt
 ├── .github/workflows/
 │   ├── deploy.yml               # 部署 Pages（push + cron）
 │   ├── fetch-tw.yml             # 台股抓取 cron
-│   └── fetch-us.yml             # 美股抓取 + Ridge 預測 cron
+│   ├── fetch-us.yml             # 美股抓取 + Ridge 預測 cron
+│   └── premarket.yml            # 盤前技術訊號 cron（有新資料才 commit + 觸發部署）
 ├── vite.config.js               # Vite + PWA 設定
 ├── index.html
 └── package.json
@@ -295,6 +309,7 @@ GitHub Actions 自動跑（時間皆為台北時間 UTC+8）：
 |----------|----------|------|
 | `fetch-tw.yml` | 工作日 14:00 | 抓台股收盤 + 算估值 + ETF + 大盤 + commit |
 | `fetch-us.yml` | 工作日 05:00 | 抓 ADR + 匯率 + SOX → 跑 Ridge 預測 → commit |
+| `premarket.yml` | 工作日 15:30 / 19:00 + 隔日 06:30 補跑 | 抓證交所 + 櫃買全市場收盤 → 算盤前訊號 → 有新交易日才 commit 並觸發 deploy |
 | `deploy.yml` | push 時 + 工作日 14:15 / 05:15 | 建置 + 部署到 Pages |
 
 > Note：GITHUB_TOKEN 觸發的 push 不會啟動其他 workflow，所以 deploy 用獨立 cron 在 fetch 後 15 分鐘跑。
