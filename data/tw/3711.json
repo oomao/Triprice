@@ -3501,13 +3501,13 @@
   "pbr": 5.14,
   "adr": {
     "symbol": "ASX",
-    "close": 30.02,
-    "close_date": "2026-12-14",
-    "change": -1.18,
-    "change_pct": -3.78,
+    "close": 28.81,
+    "close_date": "2026-12-15",
+    "change": -1.21,
+    "change_pct": -4.03,
     "ratio": 2,
-    "fx_rate": 33.07,
-    "implied_tw_price": 496.38,
-    "premium_pct": 2.88
+    "fx_rate": 33.079,
+    "implied_tw_price": 476.5,
+    "premium_pct": -3.15
   }
 }
