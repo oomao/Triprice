@@ -3508,13 +3508,13 @@
   "pbr": 7.75,
   "adr": {
     "symbol": "TSM",
-    "close": 317.41,
-    "close_date": "2026-12-15",
-    "change": -5.79,
-    "change_pct": -1.79,
+    "close": 333.4,
+    "close_date": "2026-12-16",
+    "change": 15.99,
+    "change_pct": 5.04,
     "ratio": 5,
-    "fx_rate": 33.079,
-    "implied_tw_price": 2099.92,
-    "premium_pct": 3.96
+    "fx_rate": 33.053,
+    "implied_tw_price": 2203.97,
+    "premium_pct": 5.45
   }
 }
