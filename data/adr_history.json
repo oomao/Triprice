@@ -3781,6 +3781,29 @@
       },
       "sox_close": 10180.03,
       "sox_change_pct": 8.65
+    },
+    {
+      "date": "2026-12-19",
+      "updated": "2026-12-19 09:01:19+08:00",
+      "avg_premium_pct": 5.7,
+      "avg_adr_change_pct": 5.71,
+      "signal_code": "strong_bull",
+      "per_adr": {
+        "TSM": {
+          "premium_pct": 11.14,
+          "adr_change_pct": 7.1
+        },
+        "HNHPF": {
+          "premium_pct": -0.42,
+          "adr_change_pct": 1.28
+        },
+        "ASX": {
+          "premium_pct": 6.38,
+          "adr_change_pct": 8.74
+        }
+      },
+      "sox_close": 10194.41,
+      "sox_change_pct": 0.14
     }
   ]
 }
