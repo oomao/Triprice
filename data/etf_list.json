@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 21:03:59+08:00",
-  "count": 83,
+  "updated": "2026-12-24 21:11:54+08:00",
+  "count": 121,
   "etfs": [
     {
       "code": "00662",
@@ -9,18 +9,118 @@
       "scores": {
         "yield": null,
         "return": null,
-        "scale": 76.6,
-        "stability": 84.2,
-        "total": 80.4
+        "scale": 76.5,
+        "stability": 84.0,
+        "total": 80.2
       },
-      "current_price": 23.29,
-      "change_pct": -1.23,
+      "current_price": 23.68,
+      "change_pct": 1.67,
       "return_1y": null,
       "split_detected": true,
-      "volatility": 20.79,
+      "volatility": 20.82,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 556368933.0
+      "avg_turnover": 551126875.0
+    },
+    {
+      "code": "00875",
+      "name": "國泰網路資安",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 100.0,
+        "scale": 62.9,
+        "stability": 71.0,
+        "total": 78.0
+      },
+      "current_price": 75.7,
+      "change_pct": 1.07,
+      "return_1y": 97.55,
+      "split_detected": false,
+      "volatility": 31.86,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 68301098.0
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "category": "tw_market",
+      "scores": {
+        "yield": 92.8,
+        "return": 46.5,
+        "scale": 79.4,
+        "stability": 59.5,
+        "total": 69.5
+      },
+      "current_price": 37.19,
+      "change_pct": 2.48,
+      "return_1y": 25.22,
+      "split_detected": false,
+      "volatility": 41.56,
+      "ttm_dividend": 8.6,
+      "yield_pct": 23.12,
+      "avg_turnover": 861184622.0
+    },
+    {
+      "code": "00892",
+      "name": "富邦台灣半導體",
+      "category": "us_tech",
+      "scores": {
+        "yield": 92.5,
+        "return": 59.2,
+        "scale": 72.8,
+        "stability": 53.2,
+        "total": 69.4
+      },
+      "current_price": 28.02,
+      "change_pct": 0.43,
+      "return_1y": 42.38,
+      "split_detected": false,
+      "volatility": 46.9,
+      "ttm_dividend": 6.46,
+      "yield_pct": 23.05,
+      "avg_turnover": 312975529.0
+    },
+    {
+      "code": "00891",
+      "name": "中信關鍵半導體",
+      "category": "us_tech",
+      "scores": {
+        "yield": 74.5,
+        "return": 66.2,
+        "scale": 78.3,
+        "stability": 57.1,
+        "total": 69.0
+      },
+      "current_price": 26.95,
+      "change_pct": 1.81,
+      "return_1y": 51.83,
+      "split_detected": false,
+      "volatility": 43.56,
+      "ttm_dividend": 5.1,
+      "yield_pct": 18.92,
+      "avg_turnover": 727577893.0
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "category": "dividend",
+      "scores": {
+        "yield": 60.9,
+        "return": 45.3,
+        "scale": 87.7,
+        "stability": 80.4,
+        "total": 68.6
+      },
+      "current_price": 26.16,
+      "change_pct": 1.12,
+      "return_1y": 23.63,
+      "split_detected": false,
+      "volatility": 23.87,
+      "ttm_dividend": 4.13,
+      "yield_pct": 15.79,
+      "avg_turnover": 3074426540.0
     },
     {
       "code": "00646",
@@ -28,79 +128,59 @@
       "category": "us_tech",
       "scores": {
         "yield": null,
-        "return": 42.0,
+        "return": 42.1,
         "scale": 71.4,
-        "stability": 92.1,
+        "stability": 92.0,
         "total": 68.5
       },
-      "current_price": 76.25,
-      "change_pct": -0.52,
-      "return_1y": 17.22,
+      "current_price": 77.1,
+      "change_pct": 1.11,
+      "return_1y": 19.26,
       "split_detected": false,
-      "volatility": 14.07,
+      "volatility": 14.09,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 250128964.0
+      "avg_turnover": 249686965.0
     },
     {
-      "code": "0056",
-      "name": "元大高股息",
-      "category": "dividend",
-      "scores": {
-        "yield": 60.1,
-        "return": 49.0,
-        "scale": 88.1,
-        "stability": 73.9,
-        "total": 67.8
-      },
-      "current_price": 44.32,
-      "change_pct": -2.01,
-      "return_1y": 26.63,
-      "split_detected": false,
-      "volatility": 29.46,
-      "ttm_dividend": 4.936,
-      "yield_pct": 11.14,
-      "avg_turnover": 3244986484.0
-    },
-    {
-      "code": "00770",
-      "name": "國泰北美科技",
+      "code": "00897",
+      "name": "富邦基因免疫生技",
       "category": "other",
       "scores": {
-        "yield": 100.0,
-        "return": 33.9,
-        "scale": 56.6,
-        "stability": 74.8,
-        "total": 66.3
-      },
-      "current_price": 58.9,
-      "change_pct": -1.59,
-      "return_1y": 6.41,
-      "split_detected": false,
-      "volatility": 28.73,
-      "ttm_dividend": 10.2,
-      "yield_pct": 17.32,
-      "avg_turnover": 26049356.0
-    },
-    {
-      "code": "00678",
-      "name": "群益那斯達克生技",
-      "category": "us_tech",
-      "scores": {
         "yield": null,
-        "return": 60.5,
-        "scale": 56.9,
-        "stability": 80.6,
-        "total": 66.0
+        "return": 71.1,
+        "scale": 54.1,
+        "stability": 74.3,
+        "total": 66.5
       },
-      "current_price": 47.66,
-      "change_pct": -0.58,
-      "return_1y": 42.14,
+      "current_price": 13.57,
+      "change_pct": 0.37,
+      "return_1y": 58.53,
       "split_detected": false,
-      "volatility": 23.84,
+      "volatility": 29.01,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 26884693.0
+      "avg_turnover": 17575877.0
+    },
+    {
+      "code": "00878",
+      "name": "國泰永續高股息",
+      "category": "dividend",
+      "scores": {
+        "yield": 44.6,
+        "return": 55.0,
+        "scale": 84.9,
+        "stability": 77.4,
+        "total": 65.5
+      },
+      "current_price": 27.71,
+      "change_pct": 0.95,
+      "return_1y": 36.77,
+      "split_detected": false,
+      "volatility": 26.47,
+      "ttm_dividend": 3.34,
+      "yield_pct": 12.05,
+      "avg_turnover": 1996693445.0
     },
     {
       "code": "0053",
@@ -109,58 +189,118 @@
       "scores": {
         "yield": null,
         "return": null,
-        "scale": 67.8,
-        "stability": 63.2,
-        "total": 65.5
+        "scale": 67.9,
+        "stability": 62.9,
+        "total": 65.4
       },
-      "current_price": 23.81,
-      "change_pct": -4.3,
+      "current_price": 24.42,
+      "change_pct": 2.56,
       "return_1y": null,
       "split_detected": true,
-      "volatility": 38.59,
+      "volatility": 38.65,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 145419351.0
+      "avg_turnover": 146271707.0
     },
     {
-      "code": "00642U",
-      "name": "期元大S&P石油",
+      "code": "00888",
+      "name": "永豐台灣ESG",
+      "category": "tw_market",
+      "scores": {
+        "yield": 74.5,
+        "return": 55.4,
+        "scale": 70.6,
+        "stability": 60.7,
+        "total": 65.3
+      },
+      "current_price": 25.45,
+      "change_pct": 1.76,
+      "return_1y": 37.34,
+      "split_detected": false,
+      "volatility": 40.56,
+      "ttm_dividend": 4.813,
+      "yield_pct": 18.91,
+      "avg_turnover": 223540697.0
+    },
+    {
+      "code": "00678",
+      "name": "群益那斯達克生技",
       "category": "us_tech",
       "scores": {
         "yield": null,
-        "return": 100.0,
-        "scale": 59.4,
-        "stability": 36.4,
-        "total": 65.3
+        "return": 57.7,
+        "scale": 56.9,
+        "stability": 80.5,
+        "total": 65.0
       },
-      "current_price": 30.27,
-      "change_pct": 3.13,
-      "return_1y": 95.29,
+      "current_price": 47.75,
+      "change_pct": 0.19,
+      "return_1y": 40.36,
       "split_detected": false,
-      "volatility": 61.29,
+      "volatility": 23.8,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 39561562.0
+      "avg_turnover": 26877230.0
     },
     {
-      "code": "00830",
-      "name": "國泰費城半導體",
-      "category": "us_tech",
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "category": "other",
       "scores": {
-        "yield": 71.4,
-        "return": 51.6,
-        "scale": 80.1,
-        "stability": 52.1,
-        "total": 63.8
+        "yield": 49.2,
+        "return": 47.8,
+        "scale": 81.2,
+        "stability": 78.1,
+        "total": 64.1
       },
-      "current_price": 69.75,
-      "change_pct": -3.66,
-      "return_1y": 30.25,
+      "current_price": 27.71,
+      "change_pct": 1.02,
+      "return_1y": 26.99,
       "split_detected": false,
-      "volatility": 47.96,
-      "ttm_dividend": 9.0,
-      "yield_pct": 12.9,
-      "avg_turnover": 954112460.0
+      "volatility": 25.87,
+      "ttm_dividend": 3.63,
+      "yield_pct": 13.1,
+      "avg_turnover": 1133755532.0
+    },
+    {
+      "code": "00901",
+      "name": "永豐智能車供應鏈",
+      "category": "other",
+      "scores": {
+        "yield": 100.0,
+        "return": 35.7,
+        "scale": 61.2,
+        "stability": 55.5,
+        "total": 63.1
+      },
+      "current_price": 28.25,
+      "change_pct": 2.47,
+      "return_1y": 10.65,
+      "split_detected": false,
+      "volatility": 44.9,
+      "ttm_dividend": 7.0,
+      "yield_pct": 24.78,
+      "avg_turnover": 52430795.0
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "category": "dividend",
+      "scores": {
+        "yield": 40.2,
+        "return": 49.1,
+        "scale": 88.1,
+        "stability": 73.8,
+        "total": 62.8
+      },
+      "current_price": 44.76,
+      "change_pct": 0.99,
+      "return_1y": 28.84,
+      "split_detected": false,
+      "volatility": 29.46,
+      "ttm_dividend": 4.936,
+      "yield_pct": 11.03,
+      "avg_turnover": 3239171137.0
     },
     {
       "code": "00757",
@@ -168,19 +308,79 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 39.9,
+        "return": 40.7,
         "scale": 68.4,
-        "stability": 78.6,
-        "total": 62.3
+        "stability": 78.5,
+        "total": 62.5
       },
-      "current_price": 136.7,
-      "change_pct": -0.87,
-      "return_1y": 14.44,
+      "current_price": 138.85,
+      "change_pct": 1.57,
+      "return_1y": 17.47,
       "split_detected": false,
-      "volatility": 25.48,
+      "volatility": 25.5,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 159061709.0
+      "avg_turnover": 158947816.0
+    },
+    {
+      "code": "00898",
+      "name": "國泰基因免疫革命",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 61.8,
+        "scale": 48.6,
+        "stability": 76.3,
+        "total": 62.2
+      },
+      "current_price": 10.84,
+      "change_pct": 0.56,
+      "return_1y": 45.9,
+      "split_detected": false,
+      "volatility": 27.32,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 7599781.0
+    },
+    {
+      "code": "00642U",
+      "name": "期元大S&P石油",
+      "category": "us_tech",
+      "scores": {
+        "yield": null,
+        "return": 90.8,
+        "scale": 59.3,
+        "stability": 36.0,
+        "total": 62.0
+      },
+      "current_price": 29.2,
+      "change_pct": -3.53,
+      "return_1y": 85.16,
+      "split_detected": false,
+      "volatility": 61.38,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 39225120.0
+    },
+    {
+      "code": "00861",
+      "name": "元大全球未來通訊",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 64.4,
+        "scale": 50.1,
+        "stability": 70.5,
+        "total": 61.7
+      },
+      "current_price": 76.95,
+      "change_pct": 1.79,
+      "return_1y": 49.42,
+      "split_detected": false,
+      "volatility": 32.29,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 9505422.0
     },
     {
       "code": "0057",
@@ -188,59 +388,59 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 64.2,
-        "scale": 50.1,
-        "stability": 68.2,
-        "total": 60.8
+        "return": 65.9,
+        "scale": 50.0,
+        "stability": 67.9,
+        "total": 61.3
       },
-      "current_price": 260.1,
-      "change_pct": -3.33,
-      "return_1y": 47.2,
+      "current_price": 266.0,
+      "change_pct": 2.27,
+      "return_1y": 51.52,
       "split_detected": false,
-      "volatility": 34.36,
+      "volatility": 34.41,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 9525888.0
+      "avg_turnover": 9363491.0
     },
     {
-      "code": "00690",
-      "name": "兆豐藍籌30",
+      "code": "00876",
+      "name": "元大全球5G",
       "category": "other",
       "scores": {
-        "yield": 61.8,
-        "return": 60.6,
-        "scale": 58.4,
-        "stability": 59.8,
-        "total": 60.1
+        "yield": null,
+        "return": 67.7,
+        "scale": 56.4,
+        "stability": 59.4,
+        "total": 61.2
       },
-      "current_price": 58.25,
-      "change_pct": -4.98,
-      "return_1y": 42.28,
+      "current_price": 71.0,
+      "change_pct": 1.65,
+      "return_1y": 53.88,
       "split_detected": false,
-      "volatility": 41.41,
-      "ttm_dividend": 6.64,
-      "yield_pct": 11.4,
-      "avg_turnover": 33888695.0
+      "volatility": 41.6,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 25070632.0
     },
     {
-      "code": "00712",
-      "name": "復華富時不動產",
-      "category": "other",
+      "code": "00904",
+      "name": "台新臺灣半導體30",
+      "category": "us_tech",
       "scores": {
-        "yield": 67.8,
-        "return": 11.0,
-        "scale": 73.0,
-        "stability": 86.9,
-        "total": 59.7
+        "yield": 53.3,
+        "return": 64.7,
+        "scale": 64.6,
+        "stability": 57.3,
+        "total": 60.0
       },
-      "current_price": 6.65,
-      "change_pct": -0.15,
-      "return_1y": -24.35,
+      "current_price": 30.75,
+      "change_pct": 0.65,
+      "return_1y": 49.85,
       "split_detected": false,
-      "volatility": 18.49,
-      "ttm_dividend": 0.82,
-      "yield_pct": 12.33,
-      "avg_turnover": 322561512.0
+      "volatility": 43.39,
+      "ttm_dividend": 4.32,
+      "yield_pct": 14.05,
+      "avg_turnover": 88348666.0
     },
     {
       "code": "00668",
@@ -253,14 +453,94 @@
         "stability": 91.1,
         "total": 59.6
       },
-      "current_price": 60.25,
-      "change_pct": -0.33,
-      "return_1y": 14.22,
+      "current_price": 60.75,
+      "change_pct": 0.83,
+      "return_1y": 16.05,
       "split_detected": false,
-      "volatility": 14.87,
+      "volatility": 14.86,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 6889843.0
+      "avg_turnover": 6902136.0
+    },
+    {
+      "code": "00893",
+      "name": "國泰智能電動車",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 47.9,
+        "scale": 59.8,
+        "stability": 70.1,
+        "total": 59.3
+      },
+      "current_price": 39.42,
+      "change_pct": 2.05,
+      "return_1y": 27.16,
+      "split_detected": false,
+      "volatility": 32.57,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 42558683.0
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "category": "other",
+      "scores": {
+        "yield": 67.7,
+        "return": 38.3,
+        "scale": 66.2,
+        "stability": 64.3,
+        "total": 59.1
+      },
+      "current_price": 21.31,
+      "change_pct": 1.24,
+      "return_1y": 14.26,
+      "split_detected": false,
+      "volatility": 37.47,
+      "ttm_dividend": 3.7,
+      "yield_pct": 17.36,
+      "avg_turnover": 113646750.0
+    },
+    {
+      "code": "00886",
+      "name": "永豐美國科技",
+      "category": "us_tech",
+      "scores": {
+        "yield": null,
+        "return": 54.4,
+        "scale": 40.1,
+        "stability": 82.5,
+        "total": 59.0
+      },
+      "current_price": 49.39,
+      "change_pct": 1.46,
+      "return_1y": 35.95,
+      "split_detected": false,
+      "volatility": 22.15,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 2060780.0
+    },
+    {
+      "code": "00912",
+      "name": "中信臺灣智慧50",
+      "category": "tw_market",
+      "scores": {
+        "yield": 63.2,
+        "return": 49.1,
+        "scale": 57.6,
+        "stability": 64.8,
+        "total": 58.7
+      },
+      "current_price": 25.72,
+      "change_pct": 1.94,
+      "return_1y": 28.79,
+      "split_detected": false,
+      "volatility": 37.07,
+      "ttm_dividend": 4.2,
+      "yield_pct": 16.33,
+      "avg_turnover": 30066169.0
     },
     {
       "code": "00645",
@@ -268,39 +548,39 @@
       "category": "foreign",
       "scores": {
         "yield": null,
-        "return": 45.3,
+        "return": 44.5,
         "scale": 48.2,
-        "stability": 83.2,
-        "total": 58.9
+        "stability": 83.1,
+        "total": 58.6
       },
-      "current_price": 55.5,
-      "change_pct": -0.27,
-      "return_1y": 21.71,
+      "current_price": 55.7,
+      "change_pct": 0.36,
+      "return_1y": 22.63,
       "split_detected": false,
       "volatility": 21.61,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 7165890.0
+      "avg_turnover": 7103291.0
     },
     {
-      "code": "00693U",
-      "name": "期街口S&P黃豆",
+      "code": "00830",
+      "name": "國泰費城半導體",
       "category": "us_tech",
       "scores": {
-        "yield": null,
-        "return": 32.0,
-        "scale": 53.4,
-        "stability": 88.4,
-        "total": 57.9
+        "yield": 46.8,
+        "return": 54.5,
+        "scale": 80.0,
+        "stability": 51.8,
+        "total": 58.3
       },
-      "current_price": 23.07,
-      "change_pct": -1.79,
-      "return_1y": 3.83,
+      "current_price": 71.75,
+      "change_pct": 2.87,
+      "return_1y": 36.02,
       "split_detected": false,
-      "volatility": 17.17,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 15882222.0
+      "volatility": 48.01,
+      "ttm_dividend": 9.0,
+      "yield_pct": 12.54,
+      "avg_turnover": 946950833.0
     },
     {
       "code": "006204",
@@ -308,39 +588,59 @@
       "category": "tw_market",
       "scores": {
         "yield": null,
-        "return": 58.1,
-        "scale": 45.8,
-        "stability": 69.4,
-        "total": 57.8
+        "return": 58.8,
+        "scale": 46.1,
+        "stability": 69.3,
+        "total": 58.1
       },
-      "current_price": 189.4,
-      "change_pct": -3.07,
-      "return_1y": 38.91,
+      "current_price": 191.05,
+      "change_pct": 0.87,
+      "return_1y": 41.94,
       "split_detected": false,
-      "volatility": 33.33,
+      "volatility": 33.31,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 4956158.0
+      "avg_turnover": 5141710.0
     },
     {
-      "code": "006205",
-      "name": "富邦上証",
+      "code": "00770",
+      "name": "國泰北美科技",
       "category": "other",
       "scores": {
-        "yield": null,
-        "return": 30.3,
-        "scale": 51.9,
-        "stability": 90.8,
-        "total": 57.7
+        "yield": 66.3,
+        "return": 34.5,
+        "scale": 56.6,
+        "stability": 74.6,
+        "total": 58.0
       },
-      "current_price": 38.76,
-      "change_pct": -0.21,
-      "return_1y": 1.6,
+      "current_price": 59.85,
+      "change_pct": 1.61,
+      "return_1y": 9.12,
       "split_detected": false,
-      "volatility": 15.13,
+      "volatility": 28.76,
+      "ttm_dividend": 10.2,
+      "yield_pct": 17.04,
+      "avg_turnover": 25877129.0
+    },
+    {
+      "code": "00693U",
+      "name": "期街口S&P黃豆",
+      "category": "us_tech",
+      "scores": {
+        "yield": null,
+        "return": 32.1,
+        "scale": 53.4,
+        "stability": 88.3,
+        "total": 57.9
+      },
+      "current_price": 23.4,
+      "change_pct": 1.43,
+      "return_1y": 5.79,
+      "split_detected": false,
+      "volatility": 17.21,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 12551169.0
+      "avg_turnover": 15844555.0
     },
     {
       "code": "0050",
@@ -348,19 +648,39 @@
       "category": "tw_market",
       "scores": {
         "yield": 0.0,
-        "return": 61.9,
+        "return": 63.8,
         "scale": 100.0,
-        "stability": 67.8,
-        "total": 57.4
+        "stability": 67.5,
+        "total": 57.8
       },
-      "current_price": 87.05,
-      "change_pct": -3.76,
-      "return_1y": 44.0,
+      "current_price": 89.25,
+      "change_pct": 2.53,
+      "return_1y": 48.63,
       "split_detected": false,
-      "volatility": 34.68,
+      "volatility": 34.75,
       "ttm_dividend": 1.6,
-      "yield_pct": 1.84,
-      "avg_turnover": 20328393630.0
+      "yield_pct": 1.79,
+      "avg_turnover": 20308188221.0
+    },
+    {
+      "code": "006205",
+      "name": "富邦上証",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 29.0,
+        "scale": 51.9,
+        "stability": 90.8,
+        "total": 57.2
+      },
+      "current_price": 38.7,
+      "change_pct": -0.15,
+      "return_1y": 1.57,
+      "split_detected": false,
+      "volatility": 15.13,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 12485704.0
     },
     {
       "code": "00657",
@@ -368,79 +688,19 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 47.2,
+        "return": 46.9,
         "scale": 50.8,
-        "stability": 73.3,
-        "total": 57.1
+        "stability": 73.2,
+        "total": 57.0
       },
-      "current_price": 71.75,
-      "change_pct": -1.24,
-      "return_1y": 24.24,
+      "current_price": 71.95,
+      "change_pct": 0.28,
+      "return_1y": 25.79,
       "split_detected": false,
-      "volatility": 29.96,
+      "volatility": 29.94,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 10590781.0
-    },
-    {
-      "code": "00652",
-      "name": "富邦印度",
-      "category": "foreign",
-      "scores": {
-        "yield": null,
-        "return": 28.3,
-        "scale": 53.0,
-        "stability": 89.4,
-        "total": 56.9
-      },
-      "current_price": 36.92,
-      "change_pct": -0.38,
-      "return_1y": -1.12,
-      "split_detected": false,
-      "volatility": 16.3,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 14945502.0
-    },
-    {
-      "code": "00713",
-      "name": "元大台灣高息低波",
-      "category": "dividend",
-      "scores": {
-        "yield": 22.2,
-        "return": 40.5,
-        "scale": 73.8,
-        "stability": 91.0,
-        "total": 56.9
-      },
-      "current_price": 57.5,
-      "change_pct": -0.86,
-      "return_1y": 15.28,
-      "split_detected": false,
-      "volatility": 15.01,
-      "ttm_dividend": 3.03,
-      "yield_pct": 5.27,
-      "avg_turnover": 361678209.0
-    },
-    {
-      "code": "00701",
-      "name": "國泰股利精選30",
-      "category": "other",
-      "scores": {
-        "yield": 28.0,
-        "return": 56.5,
-        "scale": 56.1,
-        "stability": 85.8,
-        "total": 56.6
-      },
-      "current_price": 37.22,
-      "change_pct": -1.46,
-      "return_1y": 36.84,
-      "split_detected": false,
-      "volatility": 19.36,
-      "ttm_dividend": 2.3,
-      "yield_pct": 6.18,
-      "avg_turnover": 23790083.0
+      "avg_turnover": 10586958.0
     },
     {
       "code": "00737",
@@ -448,99 +708,59 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 38.3,
-        "scale": 50.5,
-        "stability": 81.0,
-        "total": 56.6
+        "return": 38.8,
+        "scale": 50.9,
+        "stability": 80.9,
+        "total": 56.9
       },
-      "current_price": 38.6,
-      "change_pct": -1.88,
-      "return_1y": 12.24,
+      "current_price": 39.11,
+      "change_pct": 1.32,
+      "return_1y": 14.83,
       "split_detected": false,
-      "volatility": 23.47,
+      "volatility": 23.48,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 10091094.0
+      "avg_turnover": 10731224.0
     },
     {
-      "code": "006208",
-      "name": "富邦台50",
-      "category": "other",
-      "scores": {
-        "yield": 16.5,
-        "return": 60.3,
-        "scale": 82.1,
-        "stability": 67.3,
-        "total": 56.5
-      },
-      "current_price": 196.15,
-      "change_pct": -3.64,
-      "return_1y": 41.88,
-      "split_detected": false,
-      "volatility": 35.05,
-      "ttm_dividend": 8.63,
-      "yield_pct": 4.4,
-      "avg_turnover": 1296352968.0
-    },
-    {
-      "code": "00661",
-      "name": "元大日經225",
-      "category": "other",
-      "scores": {
-        "yield": null,
-        "return": 47.2,
-        "scale": 48.3,
-        "stability": 73.5,
-        "total": 56.3
-      },
-      "current_price": 78.4,
-      "change_pct": -1.01,
-      "return_1y": 24.25,
-      "split_detected": false,
-      "volatility": 29.83,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 7240712.0
-    },
-    {
-      "code": "00709",
-      "name": "富邦歐洲",
-      "category": "other",
-      "scores": {
-        "yield": null,
-        "return": 40.1,
-        "scale": 38.7,
-        "stability": 89.8,
-        "total": 56.2
-      },
-      "current_price": 39.65,
-      "change_pct": 0.71,
-      "return_1y": 14.69,
-      "split_detected": false,
-      "volatility": 16.01,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 1654172.0
-    },
-    {
-      "code": "00636",
-      "name": "國泰中國A50",
+      "code": "00885",
+      "name": "富邦越南",
       "category": "foreign",
       "scores": {
         "yield": null,
-        "return": 25.6,
-        "scale": 52.6,
-        "stability": 90.1,
-        "total": 56.1
+        "return": 28.1,
+        "scale": 59.7,
+        "stability": 83.0,
+        "total": 56.9
       },
-      "current_price": 24.93,
-      "change_pct": 0.32,
-      "return_1y": -4.74,
+      "current_price": 16.44,
+      "change_pct": -0.78,
+      "return_1y": 0.37,
       "split_detected": false,
-      "volatility": 15.73,
+      "volatility": 21.73,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 14039457.0
+      "avg_turnover": 41850965.0
+    },
+    {
+      "code": "00895",
+      "name": "富邦未來車",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 42.0,
+        "scale": 55.5,
+        "stability": 73.1,
+        "total": 56.9
+      },
+      "current_price": 43.93,
+      "change_pct": 2.26,
+      "return_1y": 19.25,
+      "split_detected": false,
+      "volatility": 30.02,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 21701482.0
     },
     {
       "code": "00762",
@@ -548,39 +768,179 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 43.0,
+        "return": 44.0,
         "scale": 56.9,
-        "stability": 68.4,
-        "total": 56.1
+        "stability": 68.2,
+        "total": 56.4
       },
-      "current_price": 97.6,
-      "change_pct": -1.91,
-      "return_1y": 18.66,
+      "current_price": 99.2,
+      "change_pct": 1.64,
+      "return_1y": 21.87,
       "split_detected": false,
-      "volatility": 34.19,
+      "volatility": 34.21,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 27214576.0
+      "avg_turnover": 27085480.0
     },
     {
-      "code": "0055",
-      "name": "元大MSCI金融",
+      "code": "00652",
+      "name": "富邦印度",
+      "category": "foreign",
+      "scores": {
+        "yield": null,
+        "return": 26.6,
+        "scale": 53.0,
+        "stability": 89.4,
+        "total": 56.3
+      },
+      "current_price": 36.81,
+      "change_pct": -0.3,
+      "return_1y": -1.66,
+      "split_detected": false,
+      "volatility": 16.3,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 14885200.0
+    },
+    {
+      "code": "00661",
+      "name": "元大日經225",
       "category": "other",
       "scores": {
-        "yield": 34.5,
-        "return": 46.9,
-        "scale": 64.2,
-        "stability": 76.9,
-        "total": 55.6
+        "yield": null,
+        "return": 46.6,
+        "scale": 48.3,
+        "stability": 73.4,
+        "total": 56.1
       },
-      "current_price": 37.63,
-      "change_pct": -1.7,
-      "return_1y": 23.86,
+      "current_price": 78.65,
+      "change_pct": 0.32,
+      "return_1y": 25.44,
       "split_detected": false,
-      "volatility": 26.93,
-      "ttm_dividend": 2.7,
-      "yield_pct": 7.18,
-      "avg_turnover": 82691986.0
+      "volatility": 29.82,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 7201414.0
+    },
+    {
+      "code": "00709",
+      "name": "富邦歐洲",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 39.7,
+        "scale": 38.7,
+        "stability": 89.7,
+        "total": 56.0
+      },
+      "current_price": 39.9,
+      "change_pct": 0.63,
+      "return_1y": 16.02,
+      "split_detected": false,
+      "volatility": 16.01,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 1651845.0
+    },
+    {
+      "code": "00887",
+      "name": "永豐中國科技50大",
+      "category": "foreign",
+      "scores": {
+        "yield": null,
+        "return": 34.0,
+        "scale": 63.9,
+        "stability": 69.9,
+        "total": 55.9
+      },
+      "current_price": 12.22,
+      "change_pct": -0.49,
+      "return_1y": 8.33,
+      "split_detected": false,
+      "volatility": 32.8,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 79079965.0
+    },
+    {
+      "code": "00910",
+      "name": "第一金太空衛星",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 55.4,
+        "scale": 59.4,
+        "stability": 52.4,
+        "total": 55.7
+      },
+      "current_price": 51.5,
+      "change_pct": 0.29,
+      "return_1y": 37.33,
+      "split_detected": false,
+      "volatility": 47.58,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 39934738.0
+    },
+    {
+      "code": "006208",
+      "name": "富邦台50",
+      "category": "other",
+      "scores": {
+        "yield": 10.9,
+        "return": 62.1,
+        "scale": 82.1,
+        "stability": 67.1,
+        "total": 55.5
+      },
+      "current_price": 200.95,
+      "change_pct": 2.45,
+      "return_1y": 46.36,
+      "split_detected": false,
+      "volatility": 35.11,
+      "ttm_dividend": 8.63,
+      "yield_pct": 4.29,
+      "avg_turnover": 1301411586.0
+    },
+    {
+      "code": "00636",
+      "name": "國泰中國A50",
+      "category": "foreign",
+      "scores": {
+        "yield": null,
+        "return": 23.7,
+        "scale": 52.6,
+        "stability": 90.1,
+        "total": 55.5
+      },
+      "current_price": 24.85,
+      "change_pct": -0.32,
+      "return_1y": -5.51,
+      "split_detected": false,
+      "volatility": 15.72,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 14018283.0
+    },
+    {
+      "code": "00690",
+      "name": "兆豐藍籌30",
+      "category": "other",
+      "scores": {
+        "yield": 40.6,
+        "return": 62.5,
+        "scale": 58.3,
+        "stability": 59.6,
+        "total": 55.2
+      },
+      "current_price": 59.7,
+      "change_pct": 2.49,
+      "return_1y": 46.86,
+      "split_detected": false,
+      "volatility": 41.46,
+      "ttm_dividend": 6.64,
+      "yield_pct": 11.12,
+      "avg_turnover": 33648228.0
     },
     {
       "code": "00738U",
@@ -590,17 +950,57 @@
         "yield": null,
         "return": null,
         "scale": 66.9,
-        "stability": 43.8,
-        "total": 55.4
+        "stability": 43.5,
+        "total": 55.2
       },
-      "current_price": 32.12,
-      "change_pct": -1.83,
+      "current_price": 33.3,
+      "change_pct": 3.67,
       "return_1y": null,
       "split_detected": true,
-      "volatility": 55.05,
+      "volatility": 55.09,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 126689319.0
+      "avg_turnover": 125477733.0
+    },
+    {
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "category": "dividend",
+      "scores": {
+        "yield": 15.0,
+        "return": 40.0,
+        "scale": 73.7,
+        "stability": 90.9,
+        "total": 54.9
+      },
+      "current_price": 57.8,
+      "change_pct": 0.52,
+      "return_1y": 16.49,
+      "split_detected": false,
+      "volatility": 15.01,
+      "ttm_dividend": 3.03,
+      "yield_pct": 5.24,
+      "avg_turnover": 358599727.0
+    },
+    {
+      "code": "00915",
+      "name": "凱基優選高股息30",
+      "category": "dividend",
+      "scores": {
+        "yield": 23.9,
+        "return": 49.4,
+        "scale": 63.8,
+        "stability": 81.8,
+        "total": 54.7
+      },
+      "current_price": 27.9,
+      "change_pct": 0.87,
+      "return_1y": 29.17,
+      "split_detected": false,
+      "volatility": 22.73,
+      "ttm_dividend": 2.03,
+      "yield_pct": 7.28,
+      "avg_turnover": 77924061.0
     },
     {
       "code": "00643",
@@ -608,19 +1008,19 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 23.8,
+        "return": 22.8,
         "scale": 59.4,
-        "stability": 81.7,
-        "total": 55.0
+        "stability": 81.6,
+        "total": 54.6
       },
-      "current_price": 14.88,
-      "change_pct": -1.52,
-      "return_1y": -7.23,
+      "current_price": 14.87,
+      "change_pct": -0.07,
+      "return_1y": -6.71,
       "split_detected": false,
       "volatility": 22.91,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 39868659.0
+      "avg_turnover": 39984792.0
     },
     {
       "code": "006206",
@@ -628,39 +1028,59 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 32.6,
+        "return": 30.8,
         "scale": 41.0,
-        "stability": 91.2,
-        "total": 54.9
+        "stability": 91.1,
+        "total": 54.3
       },
-      "current_price": 37.31,
-      "change_pct": 0.43,
-      "return_1y": 4.69,
+      "current_price": 37.2,
+      "change_pct": -0.29,
+      "return_1y": 4.03,
       "split_detected": false,
       "volatility": 14.84,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 2350299.0
+      "avg_turnover": 2359538.0
     },
     {
-      "code": "00731",
-      "name": "復華富時高息低波",
-      "category": "dividend",
+      "code": "00913",
+      "name": "兆豐台灣晶圓製造",
+      "category": "tw_market",
       "scores": {
-        "yield": 25.2,
-        "return": 48.5,
-        "scale": 60.3,
-        "stability": 84.3,
-        "total": 54.6
+        "yield": 33.4,
+        "return": 72.3,
+        "scale": 61.6,
+        "stability": 49.6,
+        "total": 54.2
       },
-      "current_price": 83.45,
-      "change_pct": -1.24,
-      "return_1y": 26.06,
+      "current_price": 35.7,
+      "change_pct": 1.54,
+      "return_1y": 60.09,
       "split_detected": false,
-      "volatility": 20.71,
-      "ttm_dividend": 4.79,
-      "yield_pct": 5.74,
-      "avg_turnover": 45988717.0
+      "volatility": 49.88,
+      "ttm_dividend": 3.38,
+      "yield_pct": 9.47,
+      "avg_turnover": 56026682.0
+    },
+    {
+      "code": "00701",
+      "name": "國泰股利精選30",
+      "category": "other",
+      "scores": {
+        "yield": 19.1,
+        "return": 55.6,
+        "scale": 56.1,
+        "stability": 85.8,
+        "total": 54.1
+      },
+      "current_price": 37.29,
+      "change_pct": 0.19,
+      "return_1y": 37.6,
+      "split_detected": false,
+      "volatility": 19.35,
+      "ttm_dividend": 2.3,
+      "yield_pct": 6.17,
+      "avg_turnover": 23762439.0
     },
     {
       "code": "006207",
@@ -668,59 +1088,19 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 28.0,
-        "scale": 46.8,
+        "return": 26.3,
+        "scale": 46.9,
         "stability": 88.8,
-        "total": 54.5
+        "total": 54.0
       },
-      "current_price": 29.01,
-      "change_pct": -0.51,
-      "return_1y": -1.53,
-      "split_detected": false,
-      "volatility": 16.82,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 5738142.0
-    },
-    {
-      "code": "00735",
-      "name": "國泰臺韓科技",
-      "category": "other",
-      "scores": {
-        "yield": 20.9,
-        "return": 79.7,
-        "scale": 68.8,
-        "stability": 46.1,
-        "total": 53.9
-      },
-      "current_price": 78.9,
-      "change_pct": -2.95,
-      "return_1y": 68.05,
-      "split_detected": false,
-      "volatility": 53.04,
-      "ttm_dividend": 4.0,
-      "yield_pct": 5.07,
-      "avg_turnover": 167932712.0
-    },
-    {
-      "code": "0061",
-      "name": "元大寶滬深",
-      "category": "other",
-      "scores": {
-        "yield": null,
-        "return": 28.0,
-        "scale": 44.7,
-        "stability": 88.8,
-        "total": 53.8
-      },
-      "current_price": 21.83,
-      "change_pct": -0.09,
-      "return_1y": -1.58,
+      "current_price": 28.88,
+      "change_pct": -0.45,
+      "return_1y": -1.97,
       "split_detected": false,
       "volatility": 16.83,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 4176681.0
+      "avg_turnover": 5821385.0
     },
     {
       "code": "00660",
@@ -728,39 +1108,139 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 38.9,
-        "scale": 34.6,
-        "stability": 88.0,
-        "total": 53.8
+        "return": 39.2,
+        "scale": 34.7,
+        "stability": 87.9,
+        "total": 53.9
       },
-      "current_price": 45.39,
-      "change_pct": 0.07,
-      "return_1y": 13.11,
+      "current_price": 45.84,
+      "change_pct": 0.99,
+      "return_1y": 15.35,
       "split_detected": false,
-      "volatility": 17.57,
+      "volatility": 17.56,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 884187.0
+      "avg_turnover": 894750.0
     },
     {
-      "code": "00682U",
-      "name": "期元大美元指數",
+      "code": "00712",
+      "name": "復華富時不動產",
+      "category": "other",
+      "scores": {
+        "yield": 45.8,
+        "return": 9.7,
+        "scale": 72.8,
+        "stability": 86.8,
+        "total": 53.8
+      },
+      "current_price": 6.65,
+      "change_pct": 0.0,
+      "return_1y": -24.43,
+      "split_detected": false,
+      "volatility": 18.49,
+      "ttm_dividend": 0.82,
+      "yield_pct": 12.33,
+      "avg_turnover": 310372315.0
+    },
+    {
+      "code": "00917",
+      "name": "中信特選金融",
+      "category": "other",
+      "scores": {
+        "yield": 58.8,
+        "return": 26.8,
+        "scale": 54.2,
+        "stability": 74.9,
+        "total": 53.7
+      },
+      "current_price": 22.88,
+      "change_pct": 0.79,
+      "return_1y": -1.29,
+      "split_detected": false,
+      "volatility": 28.54,
+      "ttm_dividend": 3.5,
+      "yield_pct": 15.3,
+      "avg_turnover": 17874691.0
+    },
+    {
+      "code": "00905",
+      "name": "FT臺灣Smart",
+      "category": "tw_market",
+      "scores": {
+        "yield": 45.7,
+        "return": 47.7,
+        "scale": 57.2,
+        "stability": 63.9,
+        "total": 53.6
+      },
+      "current_price": 20.4,
+      "change_pct": 1.75,
+      "return_1y": 26.94,
+      "split_detected": false,
+      "volatility": 37.84,
+      "ttm_dividend": 2.508,
+      "yield_pct": 12.29,
+      "avg_turnover": 28476307.0
+    },
+    {
+      "code": "00894",
+      "name": "中信小資高價30",
+      "category": "other",
+      "scores": {
+        "yield": 44.0,
+        "return": 54.3,
+        "scale": 62.1,
+        "stability": 53.5,
+        "total": 53.5
+      },
+      "current_price": 34.03,
+      "change_pct": 2.5,
+      "return_1y": 35.85,
+      "split_detected": false,
+      "volatility": 46.63,
+      "ttm_dividend": 4.05,
+      "yield_pct": 11.9,
+      "avg_turnover": 60321779.0
+    },
+    {
+      "code": "0052",
+      "name": "富邦科技",
+      "category": "other",
+      "scores": {
+        "yield": 2.2,
+        "return": 63.1,
+        "scale": 82.7,
+        "stability": 65.1,
+        "total": 53.3
+      },
+      "current_price": 52.2,
+      "change_pct": 2.55,
+      "return_1y": 47.67,
+      "split_detected": false,
+      "volatility": 36.85,
+      "ttm_dividend": 1.199,
+      "yield_pct": 2.3,
+      "avg_turnover": 1429319783.0
+    },
+    {
+      "code": "0061",
+      "name": "元大寶滬深",
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 34.9,
-        "scale": 26.6,
-        "stability": 98.5,
+        "return": 26.4,
+        "scale": 44.7,
+        "stability": 88.8,
         "total": 53.3
       },
-      "current_price": 21.99,
-      "change_pct": 0.0,
-      "return_1y": 7.79,
+      "current_price": 21.82,
+      "change_pct": -0.05,
+      "return_1y": -1.93,
       "split_detected": false,
-      "volatility": 8.61,
+      "volatility": 16.82,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 256731.0
+      "avg_turnover": 4160438.0
     },
     {
       "code": "00763U",
@@ -768,79 +1248,139 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 30.5,
+        "return": 30.0,
         "scale": 52.6,
-        "stability": 76.3,
-        "total": 53.1
-      },
-      "current_price": 28.08,
-      "change_pct": -0.92,
-      "return_1y": 1.81,
-      "split_detected": false,
-      "volatility": 27.45,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 14048852.0
-    },
-    {
-      "code": "00692",
-      "name": "富邦公司治理",
-      "category": "other",
-      "scores": {
-        "yield": 19.8,
-        "return": 58.0,
-        "scale": 65.0,
-        "stability": 68.9,
+        "stability": 76.1,
         "total": 52.9
       },
-      "current_price": 74.15,
-      "change_pct": -3.95,
-      "return_1y": 38.86,
+      "current_price": 28.53,
+      "change_pct": 1.6,
+      "return_1y": 2.96,
       "split_detected": false,
-      "volatility": 33.73,
-      "ttm_dividend": 3.641,
-      "yield_pct": 4.91,
-      "avg_turnover": 94495938.0
+      "volatility": 27.49,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 13904966.0
     },
     {
-      "code": "00739",
-      "name": "元大MSCI A股",
+      "code": "00682U",
+      "name": "期元大美元指數",
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 26.4,
-        "scale": 40.1,
-        "stability": 88.2,
-        "total": 51.6
+        "return": 33.4,
+        "scale": 26.6,
+        "stability": 98.5,
+        "total": 52.8
       },
-      "current_price": 24.49,
-      "change_pct": -0.41,
-      "return_1y": -3.73,
+      "current_price": 21.99,
+      "change_pct": 0.0,
+      "return_1y": 7.53,
       "split_detected": false,
-      "volatility": 17.34,
+      "volatility": 8.63,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 2052854.0
+      "avg_turnover": 256731.0
     },
     {
-      "code": "00752",
-      "name": "中信中國50",
-      "category": "foreign",
+      "code": "00735",
+      "name": "國泰臺韓科技",
+      "category": "other",
       "scores": {
-        "yield": null,
-        "return": 13.7,
-        "scale": 58.1,
-        "stability": 82.9,
-        "total": 51.6
+        "yield": 13.8,
+        "return": 82.5,
+        "scale": 68.8,
+        "stability": 45.9,
+        "total": 52.8
       },
-      "current_price": 21.16,
-      "change_pct": 2.12,
-      "return_1y": -20.78,
+      "current_price": 80.7,
+      "change_pct": 2.28,
+      "return_1y": 73.88,
       "split_detected": false,
-      "volatility": 21.82,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 32618269.0
+      "volatility": 53.06,
+      "ttm_dividend": 4.0,
+      "yield_pct": 4.96,
+      "avg_turnover": 167301084.0
+    },
+    {
+      "code": "0055",
+      "name": "元大MSCI金融",
+      "category": "other",
+      "scores": {
+        "yield": 23.1,
+        "return": 46.8,
+        "scale": 64.2,
+        "stability": 76.8,
+        "total": 52.7
+      },
+      "current_price": 37.96,
+      "change_pct": 0.88,
+      "return_1y": 25.61,
+      "split_detected": false,
+      "volatility": 26.93,
+      "ttm_dividend": 2.7,
+      "yield_pct": 7.11,
+      "avg_turnover": 82567077.0
+    },
+    {
+      "code": "00731",
+      "name": "復華富時高息低波",
+      "category": "dividend",
+      "scores": {
+        "yield": 17.0,
+        "return": 48.7,
+        "scale": 60.3,
+        "stability": 84.2,
+        "total": 52.5
+      },
+      "current_price": 84.0,
+      "change_pct": 0.66,
+      "return_1y": 28.24,
+      "split_detected": false,
+      "volatility": 20.69,
+      "ttm_dividend": 4.79,
+      "yield_pct": 5.7,
+      "avg_turnover": 45476515.0
+    },
+    {
+      "code": "00900",
+      "name": "富邦特選高股息30",
+      "category": "dividend",
+      "scores": {
+        "yield": 17.0,
+        "return": 49.3,
+        "scale": 63.2,
+        "stability": 79.2,
+        "total": 52.2
+      },
+      "current_price": 16.67,
+      "change_pct": 1.4,
+      "return_1y": 29.02,
+      "split_detected": false,
+      "volatility": 24.92,
+      "ttm_dividend": 0.95,
+      "yield_pct": 5.7,
+      "avg_turnover": 70755826.0
+    },
+    {
+      "code": "00882",
+      "name": "中信中國高股息",
+      "category": "dividend",
+      "scores": {
+        "yield": 19.9,
+        "return": 29.8,
+        "scale": 65.8,
+        "stability": 91.8,
+        "total": 51.8
+      },
+      "current_price": 15.7,
+      "change_pct": 0.0,
+      "return_1y": 2.68,
+      "split_detected": false,
+      "volatility": 14.27,
+      "ttm_dividend": 1.0,
+      "yield_pct": 6.37,
+      "avg_turnover": 105492888.0
     },
     {
       "code": "00411A",
@@ -848,39 +1388,159 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 28.0,
+        "return": 29.0,
         "scale": 65.2,
-        "stability": 61.1,
-        "total": 51.4
+        "stability": 60.8,
+        "total": 51.7
       },
-      "current_price": 9.5,
-      "change_pct": -1.86,
-      "return_1y": -1.55,
+      "current_price": 9.81,
+      "change_pct": 3.26,
+      "return_1y": 1.66,
       "split_detected": false,
-      "volatility": 40.32,
+      "volatility": 40.46,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 96551562.0
+      "avg_turnover": 96299117.0
     },
     {
-      "code": "00850",
-      "name": "元大臺灣ESG永續",
-      "category": "tw_market",
+      "code": "00692",
+      "name": "富邦公司治理",
+      "category": "other",
       "scores": {
-        "yield": 19.3,
-        "return": 57.7,
-        "scale": 62.1,
-        "stability": 66.5,
+        "yield": 13.1,
+        "return": 59.6,
+        "scale": 65.0,
+        "stability": 68.7,
+        "total": 51.6
+      },
+      "current_price": 75.8,
+      "change_pct": 2.23,
+      "return_1y": 43.02,
+      "split_detected": false,
+      "volatility": 33.78,
+      "ttm_dividend": 3.641,
+      "yield_pct": 4.8,
+      "avg_turnover": 93803084.0
+    },
+    {
+      "code": "00858",
+      "name": "永豐美國500大",
+      "category": "us_tech",
+      "scores": {
+        "yield": 26.2,
+        "return": 35.6,
+        "scale": 53.4,
+        "stability": 90.7,
+        "total": 51.5
+      },
+      "current_price": 35.8,
+      "change_pct": 0.93,
+      "return_1y": 10.49,
+      "split_detected": false,
+      "volatility": 15.19,
+      "ttm_dividend": 2.8,
+      "yield_pct": 7.82,
+      "avg_turnover": 15751402.0
+    },
+    {
+      "code": "00752",
+      "name": "中信中國50",
+      "category": "foreign",
+      "scores": {
+        "yield": null,
+        "return": 13.2,
+        "scale": 58.2,
+        "stability": 82.9,
         "total": 51.4
       },
-      "current_price": 72.4,
-      "change_pct": -3.85,
-      "return_1y": 38.43,
+      "current_price": 21.23,
+      "change_pct": 0.33,
+      "return_1y": -19.74,
       "split_detected": false,
-      "volatility": 35.77,
-      "ttm_dividend": 3.5,
-      "yield_pct": 4.83,
-      "avg_turnover": 60392984.0
+      "volatility": 21.81,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 32857652.0
+    },
+    {
+      "code": "00911",
+      "name": "兆豐洲際半導體",
+      "category": "us_tech",
+      "scores": {
+        "yield": 36.1,
+        "return": 63.6,
+        "scale": 51.4,
+        "stability": 54.0,
+        "total": 51.3
+      },
+      "current_price": 44.6,
+      "change_pct": 2.79,
+      "return_1y": 48.32,
+      "split_detected": false,
+      "volatility": 46.22,
+      "ttm_dividend": 4.5,
+      "yield_pct": 10.09,
+      "avg_turnover": 11595447.0
+    },
+    {
+      "code": "00739",
+      "name": "元大MSCI A股",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 25.0,
+        "scale": 40.0,
+        "stability": 88.2,
+        "total": 51.1
+      },
+      "current_price": 24.5,
+      "change_pct": 0.04,
+      "return_1y": -3.73,
+      "split_detected": false,
+      "volatility": 17.34,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 2027248.0
+    },
+    {
+      "code": "00903",
+      "name": "富邦元宇宙",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 33.3,
+        "scale": 45.3,
+        "stability": 74.7,
+        "total": 51.1
+      },
+      "current_price": 18.01,
+      "change_pct": 0.78,
+      "return_1y": 7.39,
+      "split_detected": false,
+      "volatility": 28.74,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 4537984.0
+    },
+    {
+      "code": "00899",
+      "name": "FT潔淨能源",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 34.3,
+        "scale": 37.1,
+        "stability": 80.4,
+        "total": 50.6
+      },
+      "current_price": 21.46,
+      "change_pct": 1.08,
+      "return_1y": 8.77,
+      "split_detected": false,
+      "volatility": 23.91,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 1285374.0
     },
     {
       "code": "00402A",
@@ -888,39 +1548,39 @@
       "category": "us_tech",
       "scores": {
         "yield": null,
-        "return": 20.8,
-        "scale": 58.3,
+        "return": 20.3,
+        "scale": 58.1,
         "stability": 72.7,
-        "total": 50.6
-      },
-      "current_price": 8.88,
-      "change_pct": -1.66,
-      "return_1y": -11.29,
-      "split_detected": false,
-      "volatility": 30.48,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 33823186.0
-    },
-    {
-      "code": "0052",
-      "name": "富邦科技",
-      "category": "other",
-      "scores": {
-        "yield": 3.4,
-        "return": null,
-        "scale": 82.7,
-        "stability": 65.2,
         "total": 50.4
       },
-      "current_price": 50.9,
-      "change_pct": -3.96,
-      "return_1y": null,
-      "split_detected": true,
-      "volatility": 36.85,
-      "ttm_dividend": 1.199,
-      "yield_pct": 2.36,
-      "avg_turnover": 1433116077.0
+      "current_price": 8.99,
+      "change_pct": 1.24,
+      "return_1y": -10.19,
+      "split_detected": false,
+      "volatility": 30.42,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 32415334.0
+    },
+    {
+      "code": "00850",
+      "name": "元大臺灣ESG永續",
+      "category": "tw_market",
+      "scores": {
+        "yield": 12.9,
+        "return": 58.6,
+        "scale": 62.1,
+        "stability": 66.3,
+        "total": 50.0
+      },
+      "current_price": 73.65,
+      "change_pct": 1.73,
+      "return_1y": 41.63,
+      "split_detected": false,
+      "volatility": 35.8,
+      "ttm_dividend": 3.5,
+      "yield_pct": 4.75,
+      "avg_turnover": 60147386.0
     },
     {
       "code": "00639",
@@ -928,59 +1588,19 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 19.3,
+        "return": 18.0,
         "scale": 50.3,
-        "stability": 81.6,
-        "total": 50.4
+        "stability": 81.5,
+        "total": 49.9
       },
-      "current_price": 12.6,
-      "change_pct": -1.41,
-      "return_1y": -13.28,
+      "current_price": 12.58,
+      "change_pct": -0.16,
+      "return_1y": -13.24,
       "split_detected": false,
       "volatility": 23.0,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 9896652.0
-    },
-    {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "category": "tw_market",
-      "scores": {
-        "yield": 63.0,
-        "return": 0.0,
-        "scale": 92.6,
-        "stability": 44.8,
-        "total": 50.1
-      },
-      "current_price": 5.86,
-      "change_pct": -5.48,
-      "return_1y": -39.21,
-      "split_detected": false,
-      "volatility": 54.17,
-      "ttm_dividend": 0.68,
-      "yield_pct": 11.6,
-      "avg_turnover": 6559631794.0
-    },
-    {
-      "code": "00783",
-      "name": "富邦中証500",
-      "category": "other",
-      "scores": {
-        "yield": null,
-        "return": 29.7,
-        "scale": 41.4,
-        "stability": 79.1,
-        "total": 50.1
-      },
-      "current_price": 24.22,
-      "change_pct": -0.74,
-      "return_1y": 0.67,
-      "split_detected": false,
-      "volatility": 25.12,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 2506338.0
+      "avg_turnover": 9802177.0
     },
     {
       "code": "00700",
@@ -988,139 +1608,119 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 22.0,
-        "scale": 42.0,
-        "stability": 85.5,
-        "total": 49.8
+        "return": 21.4,
+        "scale": 41.9,
+        "stability": 85.4,
+        "total": 49.6
       },
-      "current_price": 16.73,
-      "change_pct": 2.01,
-      "return_1y": -9.67,
+      "current_price": 16.79,
+      "change_pct": 0.36,
+      "return_1y": -8.6,
       "split_detected": false,
-      "volatility": 19.68,
+      "volatility": 19.67,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 2725879.0
+      "avg_turnover": 2701325.0
+    },
+    {
+      "code": "00783",
+      "name": "富邦中証500",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 28.5,
+        "scale": 41.4,
+        "stability": 79.0,
+        "total": 49.6
+      },
+      "current_price": 24.15,
+      "change_pct": -0.29,
+      "return_1y": 0.92,
+      "split_detected": false,
+      "volatility": 25.12,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 2501620.0
+    },
+    {
+      "code": "00877",
+      "name": "復華中國5G",
+      "category": "foreign",
+      "scores": {
+        "yield": null,
+        "return": 28.0,
+        "scale": 64.8,
+        "stability": 54.0,
+        "total": 48.9
+      },
+      "current_price": 22.22,
+      "change_pct": -0.8,
+      "return_1y": 0.27,
+      "split_detected": false,
+      "volatility": 46.15,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 91426841.0
+    },
+    {
+      "code": "00907",
+      "name": "永豐優息存股",
+      "category": "other",
+      "scores": {
+        "yield": 21.6,
+        "return": 32.1,
+        "scale": 54.3,
+        "stability": 86.2,
+        "total": 48.5
+      },
+      "current_price": 15.87,
+      "change_pct": 0.57,
+      "return_1y": 5.8,
+      "split_detected": false,
+      "volatility": 18.96,
+      "ttm_dividend": 1.073,
+      "yield_pct": 6.76,
+      "avg_turnover": 18029955.0
+    },
+    {
+      "code": "00916",
+      "name": "國泰全球品牌50",
+      "category": "other",
+      "scores": {
+        "yield": 22.0,
+        "return": 33.2,
+        "scale": 52.3,
+        "stability": 84.8,
+        "total": 48.1
+      },
+      "current_price": 28.02,
+      "change_pct": 0.43,
+      "return_1y": 7.27,
+      "split_detected": false,
+      "volatility": 20.17,
+      "ttm_dividend": 1.92,
+      "yield_pct": 6.85,
+      "avg_turnover": 13420447.0
     },
     {
       "code": "00728",
       "name": "第一金工業30",
       "category": "other",
       "scores": {
-        "yield": 14.5,
-        "return": 56.0,
+        "yield": 9.7,
+        "return": 57.1,
         "scale": 58.8,
-        "stability": 62.3,
-        "total": 47.9
+        "stability": 62.1,
+        "total": 46.9
       },
-      "current_price": 47.7,
-      "change_pct": -3.81,
-      "return_1y": 36.09,
+      "current_price": 48.65,
+      "change_pct": 1.99,
+      "return_1y": 39.64,
       "split_detected": false,
-      "volatility": 39.35,
+      "volatility": 39.38,
       "ttm_dividend": 1.95,
-      "yield_pct": 4.09,
-      "avg_turnover": 36387359.0
-    },
-    {
-      "code": "00702",
-      "name": "國泰標普低波高息",
-      "category": "dividend",
-      "scores": {
-        "yield": 22.5,
-        "return": 36.3,
-        "scale": 42.7,
-        "stability": 86.9,
-        "total": 47.1
-      },
-      "current_price": 24.95,
-      "change_pct": 0.08,
-      "return_1y": 9.62,
-      "split_detected": false,
-      "volatility": 18.44,
-      "ttm_dividend": 1.33,
-      "yield_pct": 5.33,
-      "avg_turnover": 3059063.0
-    },
-    {
-      "code": "00730",
-      "name": "富邦臺灣優質高息",
-      "category": "dividend",
-      "scores": {
-        "yield": 20.5,
-        "return": 46.1,
-        "scale": 44.4,
-        "stability": 77.3,
-        "total": 47.1
-      },
-      "current_price": 26.5,
-      "change_pct": -1.23,
-      "return_1y": 22.8,
-      "split_detected": false,
-      "volatility": 26.63,
-      "ttm_dividend": 1.33,
-      "yield_pct": 5.02,
-      "avg_turnover": 3967471.0
-    },
-    {
-      "code": "00840B",
-      "name": "凱基IG精選15+",
-      "category": "other",
-      "scores": {
-        "yield": 20.9,
-        "return": 25.8,
-        "scale": 42.6,
-        "stability": 97.6,
-        "total": 46.7
-      },
-      "current_price": 29.07,
-      "change_pct": -0.21,
-      "return_1y": -4.47,
-      "split_detected": false,
-      "volatility": 9.36,
-      "ttm_dividend": 1.475,
-      "yield_pct": 5.07,
-      "avg_turnover": 2989182.0
-    },
-    {
-      "code": "00401A",
-      "name": "主動摩根台灣鑫收",
-      "category": "tw_market",
-      "scores": {
-        "yield": 27.5,
-        "return": 29.4,
-        "scale": 66.4,
-        "stability": 63.1,
-        "total": 46.6
-      },
-      "current_price": 10.64,
-      "change_pct": -3.54,
-      "return_1y": 0.28,
-      "split_detected": false,
-      "volatility": 38.64,
-      "ttm_dividend": 0.648,
-      "yield_pct": 6.09,
-      "avg_turnover": 117092379.0
-    },
-    {
-      "code": "0051",
-      "name": "元大中型100",
-      "category": "other",
-      "scores": {
-        "yield": 13.8,
-        "return": 49.7,
-        "scale": 51.4,
-        "stability": 68.0,
-        "total": 45.7
-      },
-      "current_price": 113.15,
-      "change_pct": -2.46,
-      "return_1y": 27.64,
-      "split_detected": false,
-      "volatility": 34.46,
-      "ttm_dividend": 4.5,
-      "yield_pct": 3.98,
-      "avg_turnover": 11556530.0
+      "yield_pct": 4.01,
+      "avg_turnover": 36464253.0
     },
     {
       "code": "00403A",
@@ -1128,19 +1728,59 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 3.7,
-        "scale": 84.7,
-        "stability": 48.5,
+        "return": 4.2,
+        "scale": 84.5,
+        "stability": 48.2,
         "total": 45.6
       },
-      "current_price": 7.11,
-      "change_pct": -5.83,
-      "return_1y": -34.17,
+      "current_price": 7.36,
+      "change_pct": 3.52,
+      "return_1y": -31.85,
       "split_detected": false,
-      "volatility": 51.02,
+      "volatility": 51.08,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 1926394338.0
+      "avg_turnover": 1886249844.0
+    },
+    {
+      "code": "00702",
+      "name": "國泰標普低波高息",
+      "category": "dividend",
+      "scores": {
+        "yield": 15.2,
+        "return": 35.5,
+        "scale": 42.6,
+        "stability": 86.8,
+        "total": 45.0
+      },
+      "current_price": 25.19,
+      "change_pct": 0.96,
+      "return_1y": 10.39,
+      "split_detected": false,
+      "volatility": 18.46,
+      "ttm_dividend": 1.33,
+      "yield_pct": 5.28,
+      "avg_turnover": 3020092.0
+    },
+    {
+      "code": "00902",
+      "name": "中信電池及儲能",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 13.2,
+        "scale": 48.8,
+        "stability": 73.1,
+        "total": 45.0
+      },
+      "current_price": 10.59,
+      "change_pct": 0.19,
+      "return_1y": -19.71,
+      "split_detected": false,
+      "volatility": 30.1,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 7812331.0
     },
     {
       "code": "00703",
@@ -1148,79 +1788,99 @@
       "category": "foreign",
       "scores": {
         "yield": null,
-        "return": 15.0,
+        "return": 14.9,
         "scale": 33.8,
         "stability": 86.0,
         "total": 44.9
       },
-      "current_price": 17.96,
-      "change_pct": 1.64,
-      "return_1y": -19.03,
+      "current_price": 18.01,
+      "change_pct": 0.28,
+      "return_1y": -17.46,
       "split_detected": false,
-      "volatility": 19.21,
+      "volatility": 19.16,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 782620.0
+      "avg_turnover": 780231.0
+    },
+    {
+      "code": "00730",
+      "name": "富邦臺灣優質高息",
+      "category": "dividend",
+      "scores": {
+        "yield": 14.1,
+        "return": 43.6,
+        "scale": 44.2,
+        "stability": 77.2,
+        "total": 44.8
+      },
+      "current_price": 26.4,
+      "change_pct": -0.38,
+      "return_1y": 21.32,
+      "split_detected": false,
+      "volatility": 26.62,
+      "ttm_dividend": 1.33,
+      "yield_pct": 5.04,
+      "avg_turnover": 3861515.0
+    },
+    {
+      "code": "00840B",
+      "name": "凱基IG精選15+",
+      "category": "other",
+      "scores": {
+        "yield": 14.3,
+        "return": 24.8,
+        "scale": 42.5,
+        "stability": 97.6,
+        "total": 44.8
+      },
+      "current_price": 29.05,
+      "change_pct": -0.07,
+      "return_1y": -4.0,
+      "split_detected": false,
+      "volatility": 9.34,
+      "ttm_dividend": 1.475,
+      "yield_pct": 5.08,
+      "avg_turnover": 2939596.0
+    },
+    {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "category": "tw_market",
+      "scores": {
+        "yield": 41.4,
+        "return": 0.0,
+        "scale": 92.7,
+        "stability": 44.6,
+        "total": 44.7
+      },
+      "current_price": 6.02,
+      "change_pct": 2.73,
+      "return_1y": -37.55,
+      "split_detected": false,
+      "volatility": 54.13,
+      "ttm_dividend": 0.68,
+      "yield_pct": 11.3,
+      "avg_turnover": 6577762352.0
     },
     {
       "code": "00714",
       "name": "群益道瓊美國地產",
       "category": "us_tech",
       "scores": {
-        "yield": 2.1,
-        "return": 39.9,
+        "yield": 1.6,
+        "return": 39.1,
         "scale": 46.4,
-        "stability": 91.2,
-        "total": 44.9
+        "stability": 91.1,
+        "total": 44.5
       },
-      "current_price": 22.67,
-      "change_pct": 0.44,
-      "return_1y": 14.49,
+      "current_price": 22.92,
+      "change_pct": 1.1,
+      "return_1y": 15.29,
       "split_detected": false,
-      "volatility": 14.84,
+      "volatility": 14.87,
       "ttm_dividend": 0.492,
-      "yield_pct": 2.17,
-      "avg_turnover": 5383518.0
-    },
-    {
-      "code": "00400A",
-      "name": "主動國泰動能高息",
-      "category": "dividend",
-      "scores": {
-        "yield": 30.7,
-        "return": 23.1,
-        "scale": 76.9,
-        "stability": 48.2,
-        "total": 44.7
-      },
-      "current_price": 10.01,
-      "change_pct": -6.01,
-      "return_1y": -8.17,
-      "split_detected": false,
-      "volatility": 51.31,
-      "ttm_dividend": 0.66,
-      "yield_pct": 6.59,
-      "avg_turnover": 580678719.0
-    },
-    {
-      "code": "00404A",
-      "name": "主動聯博動能50",
-      "category": "other",
-      "scores": {
-        "yield": 47.2,
-        "return": 8.6,
-        "scale": 64.4,
-        "stability": 58.6,
-        "total": 44.7
-      },
-      "current_price": 7.21,
-      "change_pct": -3.61,
-      "return_1y": -27.61,
-      "split_detected": false,
-      "volatility": 42.49,
-      "ttm_dividend": 0.66,
-      "yield_pct": 9.15,
-      "avg_turnover": 85605631.0
+      "yield_pct": 2.15,
+      "avg_turnover": 5368508.0
     },
     {
       "code": "00409A",
@@ -1229,98 +1889,158 @@
       "scores": {
         "yield": null,
         "return": 9.4,
-        "scale": 67.6,
-        "stability": 56.7,
-        "total": 44.6
+        "scale": 67.4,
+        "stability": 56.5,
+        "total": 44.4
       },
-      "current_price": 7.12,
-      "change_pct": -2.33,
-      "return_1y": -26.6,
+      "current_price": 7.29,
+      "change_pct": 2.39,
+      "return_1y": -24.85,
       "split_detected": false,
       "volatility": 44.05,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 140565547.0
+      "avg_turnover": 135904814.0
+    },
+    {
+      "code": "0051",
+      "name": "元大中型100",
+      "category": "other",
+      "scores": {
+        "yield": 9.4,
+        "return": 48.9,
+        "scale": 51.3,
+        "stability": 67.9,
+        "total": 44.4
+      },
+      "current_price": 113.65,
+      "change_pct": 0.44,
+      "return_1y": 28.49,
+      "split_detected": false,
+      "volatility": 34.46,
+      "ttm_dividend": 4.5,
+      "yield_pct": 3.96,
+      "avg_turnover": 11472105.0
+    },
+    {
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "category": "tw_market",
+      "scores": {
+        "yield": 18.2,
+        "return": 29.5,
+        "scale": 66.4,
+        "stability": 63.0,
+        "total": 44.3
+      },
+      "current_price": 10.85,
+      "change_pct": 1.97,
+      "return_1y": 2.26,
+      "split_detected": false,
+      "volatility": 38.6,
+      "ttm_dividend": 0.648,
+      "yield_pct": 5.97,
+      "avg_turnover": 116349643.0
     },
     {
       "code": "00851",
       "name": "台新全球AI",
       "category": "other",
       "scores": {
-        "yield": 13.4,
-        "return": 41.6,
+        "yield": 9.0,
+        "return": 43.5,
         "scale": 46.4,
-        "stability": 77.0,
-        "total": 44.6
+        "stability": 76.9,
+        "total": 44.0
       },
-      "current_price": 63.75,
-      "change_pct": -2.82,
-      "return_1y": 16.76,
+      "current_price": 64.85,
+      "change_pct": 1.73,
+      "return_1y": 21.21,
       "split_detected": false,
-      "volatility": 26.89,
+      "volatility": 26.86,
       "ttm_dividend": 2.5,
-      "yield_pct": 3.92,
-      "avg_turnover": 5417439.0
-    },
-    {
-      "code": "00717",
-      "name": "富邦美國特別股",
-      "category": "us_tech",
-      "scores": {
-        "yield": 14.6,
-        "return": 24.8,
-        "scale": 38.8,
-        "stability": 98.6,
-        "total": 44.2
-      },
-      "current_price": 13.77,
-      "change_pct": 0.07,
-      "return_1y": -5.81,
-      "split_detected": false,
-      "volatility": 8.5,
-      "ttm_dividend": 0.564,
-      "yield_pct": 4.1,
-      "avg_turnover": 1666977.0
-    },
-    {
-      "code": "00771",
-      "name": "元大US高息特別股",
-      "category": "dividend",
-      "scores": {
-        "yield": 25.6,
-        "return": 21.5,
-        "scale": 28.0,
-        "stability": 100.0,
-        "total": 43.8
-      },
-      "current_price": 14.45,
-      "change_pct": 0.0,
-      "return_1y": -10.3,
-      "split_detected": false,
-      "volatility": 7.35,
-      "ttm_dividend": 0.84,
-      "yield_pct": 5.81,
-      "avg_turnover": 321750.0
+      "yield_pct": 3.86,
+      "avg_turnover": 5423767.0
     },
     {
       "code": "006203",
       "name": "元大MSCI台灣",
       "category": "tw_market",
       "scores": {
-        "yield": 0.5,
-        "return": 62.7,
+        "yield": 0.4,
+        "return": 63.3,
         "scale": 41.6,
-        "stability": 67.1,
-        "total": 43.0
+        "stability": 67.0,
+        "total": 43.1
       },
-      "current_price": 159.1,
-      "change_pct": -3.31,
-      "return_1y": 45.16,
+      "current_price": 161.3,
+      "change_pct": 1.38,
+      "return_1y": 47.91,
       "split_detected": false,
-      "volatility": 35.24,
+      "volatility": 35.25,
       "ttm_dividend": 3.05,
-      "yield_pct": 1.92,
-      "avg_turnover": 2580098.0
+      "yield_pct": 1.89,
+      "avg_turnover": 2588069.0
+    },
+    {
+      "code": "00717",
+      "name": "富邦美國特別股",
+      "category": "us_tech",
+      "scores": {
+        "yield": 10.0,
+        "return": 23.8,
+        "scale": 38.7,
+        "stability": 98.6,
+        "total": 42.8
+      },
+      "current_price": 13.81,
+      "change_pct": 0.29,
+      "return_1y": -5.35,
+      "split_detected": false,
+      "volatility": 8.5,
+      "ttm_dividend": 0.564,
+      "yield_pct": 4.08,
+      "avg_turnover": 1658956.0
+    },
+    {
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "category": "dividend",
+      "scores": {
+        "yield": 20.1,
+        "return": 23.8,
+        "scale": 76.8,
+        "stability": 48.0,
+        "total": 42.2
+      },
+      "current_price": 10.31,
+      "change_pct": 3.0,
+      "return_1y": -5.41,
+      "split_detected": false,
+      "volatility": 51.29,
+      "ttm_dividend": 0.66,
+      "yield_pct": 6.4,
+      "avg_turnover": 578073492.0
+    },
+    {
+      "code": "00410A",
+      "name": "主動永豐科技趨勢",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 21.2,
+        "scale": 63.9,
+        "stability": 41.0,
+        "total": 42.0
+      },
+      "current_price": 9.2,
+      "change_pct": 2.34,
+      "return_1y": -8.91,
+      "split_detected": false,
+      "volatility": 57.2,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 79109217.0
     },
     {
       "code": "00668K",
@@ -1330,97 +2050,137 @@
         "yield": null,
         "return": 34.5,
         "scale": 0.0,
-        "stability": 91.7,
-        "total": 42.1
-      },
-      "current_price": 18.21,
-      "change_pct": -0.11,
-      "return_1y": 7.18,
-      "split_detected": false,
-      "volatility": 14.43,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 4329.0
-    },
-    {
-      "code": "00410A",
-      "name": "主動永豐科技趨勢",
-      "category": "other",
-      "scores": {
-        "yield": null,
-        "return": 21.0,
-        "scale": 63.9,
-        "stability": 41.0,
+        "stability": 91.6,
         "total": 42.0
       },
-      "current_price": 8.99,
-      "change_pct": -6.74,
-      "return_1y": -10.99,
+      "current_price": 18.32,
+      "change_pct": 0.6,
+      "return_1y": 9.05,
       "split_detected": false,
-      "volatility": 57.36,
+      "volatility": 14.4,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 78764094.0
+      "avg_turnover": 4327.0
     },
     {
       "code": "00736",
       "name": "國泰新興市場",
       "category": "foreign",
       "scores": {
-        "yield": 0.3,
-        "return": 34.5,
+        "yield": 0.4,
+        "return": 33.3,
         "scale": 44.2,
         "stability": 89.0,
-        "total": 42.0
+        "total": 41.7
       },
-      "current_price": 29.08,
-      "change_pct": -1.29,
-      "return_1y": 7.23,
+      "current_price": 29.07,
+      "change_pct": -0.03,
+      "return_1y": 7.43,
       "split_detected": false,
       "volatility": 16.66,
       "ttm_dividend": 0.55,
       "yield_pct": 1.89,
-      "avg_turnover": 3855588.0
+      "avg_turnover": 3848728.0
+    },
+    {
+      "code": "00771",
+      "name": "元大US高息特別股",
+      "category": "dividend",
+      "scores": {
+        "yield": 17.5,
+        "return": 20.3,
+        "scale": 28.0,
+        "stability": 100.0,
+        "total": 41.5
+      },
+      "current_price": 14.46,
+      "change_pct": 0.07,
+      "return_1y": -10.07,
+      "split_detected": false,
+      "volatility": 7.35,
+      "ttm_dividend": 0.84,
+      "yield_pct": 5.81,
+      "avg_turnover": 320300.0
+    },
+    {
+      "code": "00404A",
+      "name": "主動聯博動能50",
+      "category": "other",
+      "scores": {
+        "yield": 31.3,
+        "return": 8.3,
+        "scale": 64.3,
+        "stability": 58.5,
+        "total": 40.6
+      },
+      "current_price": 7.34,
+      "change_pct": 1.8,
+      "return_1y": -26.31,
+      "split_detected": false,
+      "volatility": 42.42,
+      "ttm_dividend": 0.66,
+      "yield_pct": 8.99,
+      "avg_turnover": 84964448.0
     },
     {
       "code": "00733",
       "name": "富邦臺灣中小",
       "category": "tw_market",
       "scores": {
-        "yield": 15.1,
-        "return": 38.3,
+        "yield": 10.0,
+        "return": 39.4,
         "scale": 59.9,
-        "stability": 51.9,
-        "total": 41.3
+        "stability": 51.6,
+        "total": 40.2
       },
-      "current_price": 49.46,
-      "change_pct": -5.34,
-      "return_1y": 12.26,
+      "current_price": 50.6,
+      "change_pct": 2.3,
+      "return_1y": 15.68,
       "split_detected": false,
-      "volatility": 48.14,
+      "volatility": 48.18,
       "ttm_dividend": 2.065,
-      "yield_pct": 4.18,
-      "avg_turnover": 43081998.0
+      "yield_pct": 4.08,
+      "avg_turnover": 42591297.0
+    },
+    {
+      "code": "00909",
+      "name": "國泰數位支付服務",
+      "category": "other",
+      "scores": {
+        "yield": 32.9,
+        "return": 9.1,
+        "scale": 63.2,
+        "stability": 50.5,
+        "total": 38.9
+      },
+      "current_price": 29.37,
+      "change_pct": 2.26,
+      "return_1y": -25.25,
+      "split_detected": false,
+      "volatility": 49.18,
+      "ttm_dividend": 2.75,
+      "yield_pct": 9.36,
+      "avg_turnover": 71624539.0
     },
     {
       "code": "006201",
       "name": "元大富櫃50",
       "category": "other",
       "scores": {
-        "yield": 8.3,
-        "return": 46.4,
+        "yield": 5.7,
+        "return": 46.9,
         "scale": 55.9,
-        "stability": 46.2,
-        "total": 39.2
+        "stability": 45.9,
+        "total": 38.6
       },
-      "current_price": 28.82,
-      "change_pct": -5.6,
-      "return_1y": 23.22,
+      "current_price": 28.9,
+      "change_pct": 0.28,
+      "return_1y": 25.87,
       "split_detected": false,
-      "volatility": 53.02,
+      "volatility": 52.99,
       "ttm_dividend": 0.9,
-      "yield_pct": 3.12,
-      "avg_turnover": 23214662.0
+      "yield_pct": 3.11,
+      "avg_turnover": 23356168.0
     },
     {
       "code": "00407A",
@@ -1428,39 +2188,19 @@
       "category": "tw_market",
       "scores": {
         "yield": null,
-        "return": 3.0,
-        "scale": 73.5,
-        "stability": 39.1,
+        "return": 3.4,
+        "scale": 73.3,
+        "stability": 38.8,
         "total": 38.5
       },
-      "current_price": 6.41,
-      "change_pct": -7.1,
-      "return_1y": -35.12,
+      "current_price": 6.62,
+      "change_pct": 3.28,
+      "return_1y": -33.0,
       "split_detected": false,
-      "volatility": 59.05,
+      "volatility": 59.03,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 344203885.0
-    },
-    {
-      "code": "00657K",
-      "name": "國泰日經225+U",
-      "category": "other",
-      "scores": {
-        "yield": null,
-        "return": 42.0,
-        "scale": 1.3,
-        "stability": 70.3,
-        "total": 37.9
-      },
-      "current_price": 21.65,
-      "change_pct": -1.28,
-      "return_1y": 17.34,
-      "split_detected": false,
-      "volatility": 32.57,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 5259.0
+      "avg_turnover": 336930947.0
     },
     {
       "code": "00405A",
@@ -1469,18 +2209,38 @@
       "scores": {
         "yield": null,
         "return": 0.2,
-        "scale": 75.4,
-        "stability": 37.6,
-        "total": 37.7
+        "scale": 75.3,
+        "stability": 37.4,
+        "total": 37.6
       },
-      "current_price": 5.79,
-      "change_pct": -6.01,
-      "return_1y": -38.92,
+      "current_price": 5.95,
+      "change_pct": 2.76,
+      "return_1y": -37.24,
       "split_detected": false,
-      "volatility": 60.29,
+      "volatility": 60.21,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 462460678.0
+      "avg_turnover": 453824514.0
+    },
+    {
+      "code": "00657K",
+      "name": "國泰日經225+U",
+      "category": "other",
+      "scores": {
+        "yield": null,
+        "return": 41.4,
+        "scale": 1.3,
+        "stability": 70.1,
+        "total": 37.6
+      },
+      "current_price": 21.74,
+      "change_pct": 0.42,
+      "return_1y": 18.35,
+      "split_detected": false,
+      "volatility": 32.57,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 5251.0
     },
     {
       "code": "00625K",
@@ -1488,10 +2248,10 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 24.6,
+        "return": 23.3,
         "scale": 17.1,
-        "stability": 68.3,
-        "total": 36.7
+        "stability": 68.1,
+        "total": 36.2
       },
       "current_price": 8.17,
       "change_pct": 6.1,
@@ -1503,44 +2263,44 @@
       "avg_turnover": 59853.0
     },
     {
-      "code": "00636K",
-      "name": "國泰中國A50+U",
-      "category": "foreign",
-      "scores": {
-        "yield": null,
-        "return": 21.5,
-        "scale": 2.0,
-        "stability": 85.2,
-        "total": 36.2
-      },
-      "current_price": 7.55,
-      "change_pct": 0.13,
-      "return_1y": -10.33,
-      "split_detected": false,
-      "volatility": 19.89,
-      "ttm_dividend": 0.0,
-      "yield_pct": null,
-      "avg_turnover": 5888.0
-    },
-    {
       "code": "00412A",
       "name": "主動安聯亞半導體",
       "category": "us_tech",
       "scores": {
         "yield": null,
-        "return": 5.3,
-        "scale": 69.1,
+        "return": 5.2,
+        "scale": 69.0,
         "stability": 34.0,
         "total": 36.1
       },
-      "current_price": 6.62,
-      "change_pct": -5.29,
-      "return_1y": -32.1,
+      "current_price": 6.77,
+      "change_pct": 2.27,
+      "return_1y": -30.56,
       "split_detected": false,
-      "volatility": 63.38,
+      "volatility": 63.1,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 175543292.0
+      "avg_turnover": 172606309.0
+    },
+    {
+      "code": "00636K",
+      "name": "國泰中國A50+U",
+      "category": "foreign",
+      "scores": {
+        "yield": null,
+        "return": 19.6,
+        "scale": 2.0,
+        "stability": 85.2,
+        "total": 35.6
+      },
+      "current_price": 7.55,
+      "change_pct": 0.0,
+      "return_1y": -11.07,
+      "split_detected": false,
+      "volatility": 19.88,
+      "ttm_dividend": 0.0,
+      "yield_pct": null,
+      "avg_turnover": 5884.0
     },
     {
       "code": "00643K",
@@ -1548,10 +2308,10 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 15.3,
+        "return": 14.0,
         "scale": 15.3,
-        "stability": 63.3,
-        "total": 31.3
+        "stability": 63.1,
+        "total": 30.8
       },
       "current_price": 2.98,
       "change_pct": -3.25,
@@ -1567,20 +2327,20 @@
       "name": "主動第一金優股息",
       "category": "other",
       "scores": {
-        "yield": 8.3,
-        "return": 3.8,
-        "scale": 53.2,
-        "stability": 54.1,
-        "total": 29.9
+        "yield": 5.6,
+        "return": 3.5,
+        "scale": 53.1,
+        "stability": 54.0,
+        "total": 29.1
       },
-      "current_price": 6.7,
-      "change_pct": -5.5,
-      "return_1y": -34.06,
+      "current_price": 6.82,
+      "change_pct": 1.79,
+      "return_1y": -32.87,
       "split_detected": false,
-      "volatility": 46.31,
+      "volatility": 46.21,
       "ttm_dividend": 0.21,
-      "yield_pct": 3.13,
-      "avg_turnover": 15396964.0
+      "yield_pct": 3.08,
+      "avg_turnover": 15173136.0
     },
     {
       "code": "00415A",
@@ -1588,19 +2348,19 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 3.5,
-        "scale": 72.6,
-        "stability": 10.1,
+        "return": 3.2,
+        "scale": 72.5,
+        "stability": 10.4,
         "total": 28.7
       },
-      "current_price": 6.16,
-      "change_pct": -6.81,
-      "return_1y": -34.54,
+      "current_price": 6.29,
+      "change_pct": 2.11,
+      "return_1y": -33.16,
       "split_detected": false,
-      "volatility": 83.63,
+      "volatility": 83.0,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 303157855.0
+      "avg_turnover": 298237502.0
     },
     {
       "code": "00413A",
@@ -1608,19 +2368,19 @@
       "category": "other",
       "scores": {
         "yield": null,
-        "return": 10.4,
-        "scale": 63.2,
-        "stability": 9.0,
-        "total": 27.5
+        "return": 10.8,
+        "scale": 63.1,
+        "stability": 9.3,
+        "total": 27.7
       },
-      "current_price": 8.1,
-      "change_pct": -7.32,
-      "return_1y": -25.28,
+      "current_price": 8.35,
+      "change_pct": 3.09,
+      "return_1y": -22.97,
       "split_detected": false,
-      "volatility": 84.56,
+      "volatility": 83.94,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 71367851.0
+      "avg_turnover": 70541877.0
     },
     {
       "code": "00416A",
@@ -1628,19 +2388,19 @@
       "category": "tw_market",
       "scores": {
         "yield": null,
-        "return": 10.2,
-        "scale": 69.3,
-        "stability": 1.8,
-        "total": 27.1
+        "return": 10.3,
+        "scale": 69.2,
+        "stability": 2.3,
+        "total": 27.3
       },
-      "current_price": 6.91,
-      "change_pct": -7.12,
-      "return_1y": -25.54,
+      "current_price": 7.09,
+      "change_pct": 2.6,
+      "return_1y": -23.6,
       "split_detected": false,
-      "volatility": 90.68,
+      "volatility": 89.87,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 181996087.0
+      "avg_turnover": 179291892.0
     },
     {
       "code": "00418A",
@@ -1648,19 +2408,19 @@
       "category": "tw_market",
       "scores": {
         "yield": null,
-        "return": 6.0,
-        "scale": 74.8,
+        "return": 6.8,
+        "scale": 74.6,
         "stability": 0.0,
-        "total": 26.9
+        "total": 27.1
       },
-      "current_price": 7.17,
-      "change_pct": -7.0,
-      "return_1y": -31.12,
+      "current_price": 7.45,
+      "change_pct": 3.91,
+      "return_1y": -28.43,
       "split_detected": false,
-      "volatility": 92.18,
+      "volatility": 91.78,
       "ttm_dividend": 0.0,
       "yield_pct": null,
-      "avg_turnover": 422041676.0
+      "avg_turnover": 411125992.0
     }
   ]
 }
