@@ -3508,13 +3508,13 @@
   "pbr": 2.21,
   "adr": {
     "symbol": "UMC",
-    "close": 12.5,
-    "close_date": "2026-12-29",
-    "change": -0.13,
-    "change_pct": -1.03,
+    "close": 12.38,
+    "close_date": "2026-12-30",
+    "change": -0.12,
+    "change_pct": -0.96,
     "ratio": 5,
-    "fx_rate": 33.081,
-    "implied_tw_price": 82.7,
-    "premium_pct": -1.54
+    "fx_rate": 33.0668,
+    "implied_tw_price": 81.87,
+    "premium_pct": -1.36
   }
 }
