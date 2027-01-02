@@ -3508,13 +3508,13 @@
   "pbr": 3.58,
   "adr": {
     "symbol": "CHT",
-    "close": 53.39,
-    "close_date": "2026-12-30",
-    "change": 0.8,
-    "change_pct": 1.52,
+    "close": 53.24,
+    "close_date": "2026-12-31",
+    "change": -0.15,
+    "change_pct": -0.28,
     "ratio": 10,
     "fx_rate": 33.0668,
-    "implied_tw_price": 176.54,
-    "premium_pct": 1.17
+    "implied_tw_price": 176.05,
+    "premium_pct": 0.89
   }
 }
